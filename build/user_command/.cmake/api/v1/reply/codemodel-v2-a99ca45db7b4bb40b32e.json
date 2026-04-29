@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-95fe56e461640e10a4d9.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "user_command",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-6f7ba9137d3891827158.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "user_command_lib::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-user_command_lib-d1c55c0d1ede1c548fc2.json",
+					"name" : "user_command_lib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "user_command_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-user_command_node-07f8df89d434099da3d8.json",
+					"name" : "user_command_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "user_command_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-user_command_uninstall-e6598c6fc7d2fd74cb61.json",
+					"name" : "user_command_uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/robot/d1_ws/src/TITA-SDK-ROS2/build/user_command",
+		"source" : "/home/robot/d1_ws/src/TITA-SDK-ROS2/user_command"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

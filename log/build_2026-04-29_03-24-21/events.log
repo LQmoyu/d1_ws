@@ -1,0 +1,609 @@
+[0.000000] (-) TimerEvent: {}
+[0.000960] (-) JobUnselected: {'identifier': 'path_controller'}
+[0.001201] (-) JobUnselected: {'identifier': 'path_follower'}
+[0.001286] (-) JobUnselected: {'identifier': 'tita_perception_interfaces'}
+[0.001367] (-) JobUnselected: {'identifier': 'tita_system_interfaces'}
+[0.001449] (tita_bringup) JobQueued: {'identifier': 'tita_bringup', 'dependencies': OrderedDict()}
+[0.001510] (tita_locomotion_interfaces) JobQueued: {'identifier': 'tita_locomotion_interfaces', 'dependencies': OrderedDict()}
+[0.001564] (user_command) JobQueued: {'identifier': 'user_command', 'dependencies': OrderedDict([('tita_bringup', '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup'), ('tita_locomotion_interfaces', '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces')])}
+[0.001625] (tita_bringup) JobStarted: {'identifier': 'tita_bringup'}
+[0.009584] (tita_locomotion_interfaces) JobStarted: {'identifier': 'tita_locomotion_interfaces'}
+[0.016448] (tita_bringup) JobProgress: {'identifier': 'tita_bringup', 'progress': 'cmake'}
+[0.017057] (tita_bringup) JobProgress: {'identifier': 'tita_bringup', 'progress': 'build'}
+[0.018162] (tita_bringup) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/robot/d1_ws/src/TITA-SDK-ROS2/build/tita_bringup', '--', '-j6', '-l6'], 'cwd': '/home/robot/d1_ws/src/TITA-SDK-ROS2/build/tita_bringup', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/robot'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('CODEX_CI', '1'), ('USER', 'robot'), ('SSH_CLIENT', '192.168.42.104 60106 22'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/home/robot/.vscode-server/cli/servers/Stable-10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/server/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/tcf.json","messagesFile":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/nls.messages.json","corruptMarkerFile":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/tcf.json","_cacheRoot":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn","_resolvedLanguagePackCoreLocation":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409","_corruptedFile":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/corrupted.info"}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('ROS_PACKAGE_PATH', '/opt/d1_ros2/share'), ('XDG_SESSION_TYPE', 'tty'), ('DEBUG', 'release'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/d1_ros2/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/robot/.vscode-server/cli/servers/Stable-10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/robot'), ('VSCODE_RECONNECTION_GRACE_TIME', '10800000'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-0f897c80-fb3e-40e4-b438-53f4bb6cc3a8.sock'), ('ROS_PYTHON_VERSION', '3'), ('PAGER', 'cat'), ('LC_CTYPE', 'C.UTF-8'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('COLCON_PREFIX_PATH', '/opt/d1_ros2'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'robot'), ('VSCODE_HANDLES_SIGPIPE', 'true'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/opt/d1_ros2/lib/aarch64-linux-gnu/pkgconfig:/opt/d1_ros2/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('RUST_LOG', 'warn'), ('TERM', 'dumb'), ('XDG_SESSION_ID', 'c1'), ('VSCODE_CLI_REQUIRE_TOKEN', '4dd042cc-6128-431e-b80d-c9a7d6899695'), ('ROS_LOCALHOST_ONLY', '1'), ('PATH', '/home/robot/.local/bin:/home/robot/.codex/tmp/arg0/codex-arg0cBITvQ:/home/robot/.vscode-server/cli/servers/Stable-10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/server/bin/remote-cli:/home/robot/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/robot/.vscode-server/extensions/openai.chatgpt-26.422.62136-linux-arm64/bin/linux-aarch64'), ('VSCODE_AGENT_FOLDER', '/home/robot/.vscode-server'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('LANG', 'en_US.UTF-8'), ('GH_PAGER', 'cat'), ('LS_COLORS', ''), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/opt/d1_ros2:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('ELECTRON_RUN_AS_NODE', '1'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CODEX_THREAD_ID', '019dd706-085f-7fc0-890f-7dbf5d47aea4'), ('GIT_PAGER', 'cat'), ('PWD', '/home/robot/d1_ws/src/TITA-SDK-ROS2/build/tita_bringup'), ('LC_ALL', 'C.UTF-8'), ('SSH_CONNECTION', '192.168.42.104 60106 192.168.42.1 22'), ('PYTHONPATH', '/opt/d1_ros2/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/d1_ros2:/opt/ros/humble')]), 'shell': False}
+[0.021351] (tita_locomotion_interfaces) JobProgress: {'identifier': 'tita_locomotion_interfaces', 'progress': 'cmake'}
+[0.022194] (tita_locomotion_interfaces) JobProgress: {'identifier': 'tita_locomotion_interfaces', 'progress': 'build'}
+[0.022564] (tita_locomotion_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/robot/d1_ws/src/TITA-SDK-ROS2/build/tita_locomotion_interfaces', '--', '-j6', '-l6'], 'cwd': '/home/robot/d1_ws/src/TITA-SDK-ROS2/build/tita_locomotion_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/robot'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('CODEX_CI', '1'), ('USER', 'robot'), ('SSH_CLIENT', '192.168.42.104 60106 22'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/home/robot/.vscode-server/cli/servers/Stable-10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/server/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/tcf.json","messagesFile":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/nls.messages.json","corruptMarkerFile":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/tcf.json","_cacheRoot":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn","_resolvedLanguagePackCoreLocation":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409","_corruptedFile":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/corrupted.info"}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('ROS_PACKAGE_PATH', '/opt/d1_ros2/share'), ('XDG_SESSION_TYPE', 'tty'), ('DEBUG', 'release'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/d1_ros2/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/robot/.vscode-server/cli/servers/Stable-10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/robot'), ('VSCODE_RECONNECTION_GRACE_TIME', '10800000'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-0f897c80-fb3e-40e4-b438-53f4bb6cc3a8.sock'), ('ROS_PYTHON_VERSION', '3'), ('PAGER', 'cat'), ('LC_CTYPE', 'C.UTF-8'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('COLCON_PREFIX_PATH', '/opt/d1_ros2'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'robot'), ('VSCODE_HANDLES_SIGPIPE', 'true'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/opt/d1_ros2/lib/aarch64-linux-gnu/pkgconfig:/opt/d1_ros2/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('RUST_LOG', 'warn'), ('TERM', 'dumb'), ('XDG_SESSION_ID', 'c1'), ('VSCODE_CLI_REQUIRE_TOKEN', '4dd042cc-6128-431e-b80d-c9a7d6899695'), ('ROS_LOCALHOST_ONLY', '1'), ('PATH', '/home/robot/.local/bin:/home/robot/.codex/tmp/arg0/codex-arg0cBITvQ:/home/robot/.vscode-server/cli/servers/Stable-10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/server/bin/remote-cli:/home/robot/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/robot/.vscode-server/extensions/openai.chatgpt-26.422.62136-linux-arm64/bin/linux-aarch64'), ('VSCODE_AGENT_FOLDER', '/home/robot/.vscode-server'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('LANG', 'en_US.UTF-8'), ('GH_PAGER', 'cat'), ('LS_COLORS', ''), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/opt/d1_ros2:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('ELECTRON_RUN_AS_NODE', '1'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CODEX_THREAD_ID', '019dd706-085f-7fc0-890f-7dbf5d47aea4'), ('GIT_PAGER', 'cat'), ('PWD', '/home/robot/d1_ws/src/TITA-SDK-ROS2/build/tita_locomotion_interfaces'), ('LC_ALL', 'C.UTF-8'), ('SSH_CONNECTION', '192.168.42.104 60106 192.168.42.1 22'), ('PYTHONPATH', '/opt/d1_ros2/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/d1_ros2:/opt/ros/humble')]), 'shell': False}
+[0.082734] (tita_bringup) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target tita_bringup_lib\n'}
+[0.087853] (tita_locomotion_interfaces) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target tita_locomotion_interfaces__rosidl_generator_c\n'}
+[0.099776] (-) TimerEvent: {}
+[0.100308] (tita_bringup) StdoutLine: {'line': b'[100%] Built target tita_bringup_lib\n'}
+[0.104906] (tita_locomotion_interfaces) StdoutLine: {'line': b'[ 10%] Built target tita_locomotion_interfaces__rosidl_generator_c\n'}
+[0.105615] (tita_locomotion_interfaces) StdoutLine: {'line': b'[ 12%] Built target tita_locomotion_interfaces__cpp\n'}
+[0.123268] (tita_locomotion_interfaces) StdoutLine: {'line': b'[ 12%] Built target ament_cmake_python_copy_tita_locomotion_interfaces\n'}
+[0.123677] (tita_bringup) CommandEnded: {'returncode': 0}
+[0.124291] (tita_bringup) JobProgress: {'identifier': 'tita_bringup', 'progress': 'install'}
+[0.141121] (tita_bringup) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/robot/d1_ws/src/TITA-SDK-ROS2/build/tita_bringup'], 'cwd': '/home/robot/d1_ws/src/TITA-SDK-ROS2/build/tita_bringup', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/robot'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('CODEX_CI', '1'), ('USER', 'robot'), ('SSH_CLIENT', '192.168.42.104 60106 22'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/home/robot/.vscode-server/cli/servers/Stable-10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/server/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/tcf.json","messagesFile":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/nls.messages.json","corruptMarkerFile":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/tcf.json","_cacheRoot":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn","_resolvedLanguagePackCoreLocation":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409","_corruptedFile":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/corrupted.info"}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('ROS_PACKAGE_PATH', '/opt/d1_ros2/share'), ('XDG_SESSION_TYPE', 'tty'), ('DEBUG', 'release'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/d1_ros2/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/robot/.vscode-server/cli/servers/Stable-10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/robot'), ('VSCODE_RECONNECTION_GRACE_TIME', '10800000'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-0f897c80-fb3e-40e4-b438-53f4bb6cc3a8.sock'), ('ROS_PYTHON_VERSION', '3'), ('PAGER', 'cat'), ('LC_CTYPE', 'C.UTF-8'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('COLCON_PREFIX_PATH', '/opt/d1_ros2'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'robot'), ('VSCODE_HANDLES_SIGPIPE', 'true'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/opt/d1_ros2/lib/aarch64-linux-gnu/pkgconfig:/opt/d1_ros2/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('RUST_LOG', 'warn'), ('TERM', 'dumb'), ('XDG_SESSION_ID', 'c1'), ('VSCODE_CLI_REQUIRE_TOKEN', '4dd042cc-6128-431e-b80d-c9a7d6899695'), ('ROS_LOCALHOST_ONLY', '1'), ('PATH', '/home/robot/.local/bin:/home/robot/.codex/tmp/arg0/codex-arg0cBITvQ:/home/robot/.vscode-server/cli/servers/Stable-10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/server/bin/remote-cli:/home/robot/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/robot/.vscode-server/extensions/openai.chatgpt-26.422.62136-linux-arm64/bin/linux-aarch64'), ('VSCODE_AGENT_FOLDER', '/home/robot/.vscode-server'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('LANG', 'en_US.UTF-8'), ('GH_PAGER', 'cat'), ('LS_COLORS', ''), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/opt/d1_ros2:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('ELECTRON_RUN_AS_NODE', '1'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CODEX_THREAD_ID', '019dd706-085f-7fc0-890f-7dbf5d47aea4'), ('GIT_PAGER', 'cat'), ('PWD', '/home/robot/d1_ws/src/TITA-SDK-ROS2/build/tita_bringup'), ('LC_ALL', 'C.UTF-8'), ('SSH_CONNECTION', '192.168.42.104 60106 192.168.42.1 22'), ('PYTHONPATH', '/opt/d1_ros2/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/d1_ros2:/opt/ros/humble')]), 'shell': False}
+[0.149531] (tita_locomotion_interfaces) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target tita_locomotion_interfaces__rosidl_typesupport_c\n'}
+[0.150095] (tita_locomotion_interfaces) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target tita_locomotion_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[0.150288] (tita_locomotion_interfaces) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target tita_locomotion_interfaces__rosidl_typesupport_introspection_c\n'}
+[0.150759] (tita_locomotion_interfaces) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target tita_locomotion_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[0.150914] (tita_locomotion_interfaces) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target tita_locomotion_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[0.151044] (tita_locomotion_interfaces) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target tita_locomotion_interfaces__rosidl_typesupport_cpp\n'}
+[0.156040] (tita_bringup) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.156414] (tita_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/share/tita_bringup/launch\n'}
+[0.156567] (tita_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/share/tita_bringup/launch/sdk_launch.py\n'}
+[0.156677] (tita_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/share/tita_bringup/launch/launch_utils.py\n'}
+[0.156780] (tita_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/include\n'}
+[0.156880] (tita_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/include/tita_utils\n'}
+[0.156977] (tita_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/include/tita_utils/topic_names.hpp\n'}
+[0.157078] (tita_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/include/tita_utils/tita_utils.hpp\n'}
+[0.157170] (tita_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/share/tita_bringup/environment/library_path.sh\n'}
+[0.157266] (tita_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/share/tita_bringup/environment/library_path.dsv\n'}
+[0.157367] (tita_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/lib/libtita_bringup_lib.so\n'}
+[0.157460] (tita_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/share/ament_index/resource_index/package_run_dependencies/tita_bringup\n'}
+[0.157552] (tita_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/share/ament_index/resource_index/parent_prefix_path/tita_bringup\n'}
+[0.157644] (tita_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/share/tita_bringup/environment/ament_prefix_path.sh\n'}
+[0.157733] (tita_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/share/tita_bringup/environment/ament_prefix_path.dsv\n'}
+[0.157825] (tita_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/share/tita_bringup/environment/path.sh\n'}
+[0.161271] (tita_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/share/tita_bringup/environment/path.dsv\n'}
+[0.161462] (tita_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/share/tita_bringup/local_setup.bash\n'}
+[0.161573] (tita_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/share/tita_bringup/local_setup.sh\n'}
+[0.161677] (tita_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/share/tita_bringup/local_setup.zsh\n'}
+[0.161775] (tita_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/share/tita_bringup/local_setup.dsv\n'}
+[0.161870] (tita_bringup) StdoutLine: {'line': b'-- Installing: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/share/tita_bringup/package.dsv\n'}
+[0.162344] (tita_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/share/ament_index/resource_index/packages/tita_bringup\n'}
+[0.162474] (tita_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/share/tita_bringup/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[0.162581] (tita_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/share/tita_bringup/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[0.162679] (tita_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/share/tita_bringup/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[0.162806] (tita_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/share/tita_bringup/cmake/tita_bringupConfig.cmake\n'}
+[0.163112] (tita_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/share/tita_bringup/cmake/tita_bringupConfig-version.cmake\n'}
+[0.163230] (tita_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/share/tita_bringup/package.xml\n'}
+[0.163328] (tita_locomotion_interfaces) StdoutLine: {'line': b'[ 23%] Built target tita_locomotion_interfaces__rosidl_typesupport_c\n'}
+[0.163443] (tita_locomotion_interfaces) StdoutLine: {'line': b'[ 33%] Built target tita_locomotion_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[0.164537] (tita_locomotion_interfaces) StdoutLine: {'line': b'[ 43%] Built target tita_locomotion_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[0.170501] (tita_locomotion_interfaces) StdoutLine: {'line': b'[ 53%] Built target tita_locomotion_interfaces__rosidl_typesupport_introspection_c\n'}
+[0.170841] (tita_bringup) CommandEnded: {'returncode': 0}
+[0.199879] (-) TimerEvent: {}
+[0.219826] (tita_bringup) JobEnded: {'identifier': 'tita_bringup', 'rc': 0}
+[0.221368] (tita_locomotion_interfaces) StdoutLine: {'line': b'[ 64%] Built target tita_locomotion_interfaces__rosidl_typesupport_cpp\n'}
+[0.221749] (tita_locomotion_interfaces) StdoutLine: {'line': b'[ 74%] Built target tita_locomotion_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[0.221922] (tita_locomotion_interfaces) StdoutLine: {'line': b'[ 74%] Built target tita_locomotion_interfaces\n'}
+[0.249279] (tita_locomotion_interfaces) StdoutLine: {'line': b'[ 76%] Built target tita_locomotion_interfaces__py\n'}
+[0.270827] (tita_locomotion_interfaces) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target tita_locomotion_interfaces__rosidl_generator_py\n'}
+[0.291265] (tita_locomotion_interfaces) StdoutLine: {'line': b'[ 84%] Built target tita_locomotion_interfaces__rosidl_generator_py\n'}
+[0.300689] (-) TimerEvent: {}
+[0.313483] (tita_locomotion_interfaces) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target tita_locomotion_interfaces__rosidl_typesupport_c__pyext\n'}
+[0.313841] (tita_locomotion_interfaces) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target tita_locomotion_interfaces__rosidl_typesupport_fastrtps_c__pyext\n'}
+[0.313967] (tita_locomotion_interfaces) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target tita_locomotion_interfaces__rosidl_typesupport_introspection_c__pyext\n'}
+[0.332253] (tita_locomotion_interfaces) StdoutLine: {'line': b'[ 89%] Built target tita_locomotion_interfaces__rosidl_typesupport_introspection_c__pyext\n'}
+[0.332679] (tita_locomotion_interfaces) StdoutLine: {'line': b'[ 94%] Built target tita_locomotion_interfaces__rosidl_typesupport_fastrtps_c__pyext\n'}
+[0.339425] (tita_locomotion_interfaces) StdoutLine: {'line': b'[100%] Built target tita_locomotion_interfaces__rosidl_typesupport_c__pyext\n'}
+[0.400850] (-) TimerEvent: {}
+[0.500534] (tita_locomotion_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[0.501143] (-) TimerEvent: {}
+[0.501646] (tita_locomotion_interfaces) StdoutLine: {'line': b'writing tita_locomotion_interfaces.egg-info/PKG-INFO\n'}
+[0.502306] (tita_locomotion_interfaces) StdoutLine: {'line': b'writing dependency_links to tita_locomotion_interfaces.egg-info/dependency_links.txt\n'}
+[0.502897] (tita_locomotion_interfaces) StdoutLine: {'line': b'writing top-level names to tita_locomotion_interfaces.egg-info/top_level.txt\n'}
+[0.505950] (tita_locomotion_interfaces) StdoutLine: {'line': b"reading manifest file 'tita_locomotion_interfaces.egg-info/SOURCES.txt'\n"}
+[0.506907] (tita_locomotion_interfaces) StdoutLine: {'line': b"writing manifest file 'tita_locomotion_interfaces.egg-info/SOURCES.txt'\n"}
+[0.573902] (tita_locomotion_interfaces) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_tita_locomotion_interfaces_egg\n'}
+[0.596533] (tita_locomotion_interfaces) CommandEnded: {'returncode': 0}
+[0.599138] (tita_locomotion_interfaces) JobProgress: {'identifier': 'tita_locomotion_interfaces', 'progress': 'install'}
+[0.600178] (tita_locomotion_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/robot/d1_ws/src/TITA-SDK-ROS2/build/tita_locomotion_interfaces'], 'cwd': '/home/robot/d1_ws/src/TITA-SDK-ROS2/build/tita_locomotion_interfaces', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/robot'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('CODEX_CI', '1'), ('USER', 'robot'), ('SSH_CLIENT', '192.168.42.104 60106 22'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/home/robot/.vscode-server/cli/servers/Stable-10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/server/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/tcf.json","messagesFile":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/nls.messages.json","corruptMarkerFile":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/tcf.json","_cacheRoot":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn","_resolvedLanguagePackCoreLocation":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409","_corruptedFile":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/corrupted.info"}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('ROS_PACKAGE_PATH', '/opt/d1_ros2/share'), ('XDG_SESSION_TYPE', 'tty'), ('DEBUG', 'release'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/opt/d1_ros2/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/robot/.vscode-server/cli/servers/Stable-10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/robot'), ('VSCODE_RECONNECTION_GRACE_TIME', '10800000'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-0f897c80-fb3e-40e4-b438-53f4bb6cc3a8.sock'), ('ROS_PYTHON_VERSION', '3'), ('PAGER', 'cat'), ('LC_CTYPE', 'C.UTF-8'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('COLCON_PREFIX_PATH', '/opt/d1_ros2'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'robot'), ('VSCODE_HANDLES_SIGPIPE', 'true'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/opt/d1_ros2/lib/aarch64-linux-gnu/pkgconfig:/opt/d1_ros2/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('RUST_LOG', 'warn'), ('TERM', 'dumb'), ('XDG_SESSION_ID', 'c1'), ('VSCODE_CLI_REQUIRE_TOKEN', '4dd042cc-6128-431e-b80d-c9a7d6899695'), ('ROS_LOCALHOST_ONLY', '1'), ('PATH', '/home/robot/.local/bin:/home/robot/.codex/tmp/arg0/codex-arg0cBITvQ:/home/robot/.vscode-server/cli/servers/Stable-10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/server/bin/remote-cli:/home/robot/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/robot/.vscode-server/extensions/openai.chatgpt-26.422.62136-linux-arm64/bin/linux-aarch64'), ('VSCODE_AGENT_FOLDER', '/home/robot/.vscode-server'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('LANG', 'en_US.UTF-8'), ('GH_PAGER', 'cat'), ('LS_COLORS', ''), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/opt/d1_ros2:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('ELECTRON_RUN_AS_NODE', '1'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CODEX_THREAD_ID', '019dd706-085f-7fc0-890f-7dbf5d47aea4'), ('GIT_PAGER', 'cat'), ('PWD', '/home/robot/d1_ws/src/TITA-SDK-ROS2/build/tita_locomotion_interfaces'), ('LC_ALL', 'C.UTF-8'), ('SSH_CONNECTION', '192.168.42.104 60106 192.168.42.1 22'), ('PYTHONPATH', '/opt/d1_ros2/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/d1_ros2:/opt/ros/humble')]), 'shell': False}
+[0.604026] (-) TimerEvent: {}
+[0.619926] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.620504] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/ament_index/resource_index/rosidl_interfaces/tita_locomotion_interfaces\n'}
+[0.620737] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces\n'}
+[0.621358] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg\n'}
+[0.621935] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail\n'}
+[0.622212] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail/motors_status__type_support.h\n'}
+[0.622349] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail/locomotion_cmd__functions.h\n'}
+[0.622902] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail/motors_status__functions.c\n'}
+[0.623472] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail/locomotion_cmd__type_support.h\n'}
+[0.623962] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail/locomotion_cmd__functions.c\n'}
+[0.624232] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail/motors_status__struct.h\n'}
+[0.624686] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail/motors_status__functions.h\n'}
+[0.624952] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail/locomotion_cmd__struct.h\n'}
+[0.625081] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/locomotion_cmd.h\n'}
+[0.625412] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[0.625574] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/motors_status.h\n'}
+[0.626053] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/environment/library_path.sh\n'}
+[0.626169] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/environment/library_path.dsv\n'}
+[0.626488] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/lib/libtita_locomotion_interfaces__rosidl_generator_c.so\n'}
+[0.626709] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces\n'}
+[0.627653] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg\n'}
+[0.627797] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail\n'}
+[0.627918] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail/locomotion_cmd__rosidl_typesupport_fastrtps_c.h\n'}
+[0.628031] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail/motors_status__rosidl_typesupport_fastrtps_c.h\n'}
+[0.628136] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[0.628255] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/lib/libtita_locomotion_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[0.628363] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces\n'}
+[0.628465] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg\n'}
+[0.628575] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail\n'}
+[0.628675] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail/locomotion_cmd__type_support.c\n'}
+[0.628771] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail/motors_status__rosidl_typesupport_introspection_c.h\n'}
+[0.628871] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail/motors_status__type_support.c\n'}
+[0.628969] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail/locomotion_cmd__rosidl_typesupport_introspection_c.h\n'}
+[0.629104] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[0.629206] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/lib/libtita_locomotion_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[0.629306] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/lib/libtita_locomotion_interfaces__rosidl_typesupport_c.so\n'}
+[0.629407] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces\n'}
+[0.629507] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg\n'}
+[0.629605] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail\n'}
+[0.629704] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail/motors_status__type_support.hpp\n'}
+[0.629801] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail/locomotion_cmd__type_support.hpp\n'}
+[0.629900] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail/motors_status__struct.hpp\n'}
+[0.629998] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail/motors_status__traits.hpp\n'}
+[0.630099] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail/locomotion_cmd__traits.hpp\n'}
+[0.630202] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail/motors_status__builder.hpp\n'}
+[0.630311] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail/locomotion_cmd__struct.hpp\n'}
+[0.630420] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail/locomotion_cmd__builder.hpp\n'}
+[0.630538] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[0.630647] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/locomotion_cmd.hpp\n'}
+[0.630759] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/motors_status.hpp\n'}
+[0.630884] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces\n'}
+[0.630995] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg\n'}
+[0.631103] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail\n'}
+[0.631212] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail/dds_fastrtps\n'}
+[0.631320] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail/motors_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.631427] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail/locomotion_cmd__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.631558] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[0.631691] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/lib/libtita_locomotion_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[0.631803] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces\n'}
+[0.631913] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg\n'}
+[0.632022] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail\n'}
+[0.632133] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail/motors_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.632243] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail/locomotion_cmd__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.632354] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail/motors_status__type_support.cpp\n'}
+[0.632463] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/include/tita_locomotion_interfaces/tita_locomotion_interfaces/msg/detail/locomotion_cmd__type_support.cpp\n'}
+[0.632571] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/lib/libtita_locomotion_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[0.632680] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/lib/libtita_locomotion_interfaces__rosidl_typesupport_cpp.so\n'}
+[0.632802] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/environment/pythonpath.sh\n'}
+[0.632904] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/environment/pythonpath.dsv\n'}
+[0.632991] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages/tita_locomotion_interfaces-0.0.1-py3.10.egg-info\n'}
+[0.633088] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Installing: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages/tita_locomotion_interfaces-0.0.1-py3.10.egg-info/dependency_links.txt\n'}
+[0.633179] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Installing: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages/tita_locomotion_interfaces-0.0.1-py3.10.egg-info/PKG-INFO\n'}
+[0.633266] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Installing: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages/tita_locomotion_interfaces-0.0.1-py3.10.egg-info/top_level.txt\n'}
+[0.633364] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Installing: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages/tita_locomotion_interfaces-0.0.1-py3.10.egg-info/SOURCES.txt\n'}
+[0.633452] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages/tita_locomotion_interfaces\n'}
+[0.633547] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages/tita_locomotion_interfaces/__init__.py\n'}
+[0.633638] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages/tita_locomotion_interfaces/_tita_locomotion_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[0.633729] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages/tita_locomotion_interfaces/_tita_locomotion_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[0.633819] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages/tita_locomotion_interfaces/tita_locomotion_interfaces_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so\n'}
+[0.633929] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages/tita_locomotion_interfaces/libtita_locomotion_interfaces__rosidl_generator_py.so\n'}
+[0.634022] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages/tita_locomotion_interfaces/_tita_locomotion_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[0.634114] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages/tita_locomotion_interfaces/tita_locomotion_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so\n'}
+[0.634206] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages/tita_locomotion_interfaces/tita_locomotion_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so\n'}
+[0.634314] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages/tita_locomotion_interfaces/msg\n'}
+[0.634406] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages/tita_locomotion_interfaces/msg/__init__.py\n'}
+[0.634498] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages/tita_locomotion_interfaces/msg/_motors_status.py\n'}
+[0.634592] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages/tita_locomotion_interfaces/msg/_motors_status_s.c\n'}
+[0.634683] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages/tita_locomotion_interfaces/msg/_locomotion_cmd_s.c\n'}
+[0.634777] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages/tita_locomotion_interfaces/msg/_locomotion_cmd.py\n'}
+[0.678550] (tita_locomotion_interfaces) StdoutLine: {'line': b"Listing '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages/tita_locomotion_interfaces'...\n"}
+[0.678935] (tita_locomotion_interfaces) StdoutLine: {'line': b"Listing '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages/tita_locomotion_interfaces/msg'...\n"}
+[0.688486] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages/tita_locomotion_interfaces/tita_locomotion_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so\n'}
+[0.688977] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages/tita_locomotion_interfaces/tita_locomotion_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so\n'}
+[0.689308] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages/tita_locomotion_interfaces/tita_locomotion_interfaces_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so\n'}
+[0.689612] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/lib/libtita_locomotion_interfaces__rosidl_generator_py.so\n'}
+[0.690539] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/msg/LocomotionCmd.idl\n'}
+[0.691199] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/msg/MotorsStatus.idl\n'}
+[0.691329] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/msg/LocomotionCmd.msg\n'}
+[0.691437] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/msg/MotorsStatus.msg\n'}
+[0.691871] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/ament_index/resource_index/package_run_dependencies/tita_locomotion_interfaces\n'}
+[0.692658] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/ament_index/resource_index/parent_prefix_path/tita_locomotion_interfaces\n'}
+[0.692944] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/environment/ament_prefix_path.sh\n'}
+[0.693156] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/environment/ament_prefix_path.dsv\n'}
+[0.693697] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/environment/path.sh\n'}
+[0.694839] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/environment/path.dsv\n'}
+[0.695007] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/local_setup.bash\n'}
+[0.695153] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/local_setup.sh\n'}
+[0.695659] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/local_setup.zsh\n'}
+[0.695829] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/local_setup.dsv\n'}
+[0.695966] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Installing: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/package.dsv\n'}
+[0.696068] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/ament_index/resource_index/packages/tita_locomotion_interfaces\n'}
+[0.696170] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/cmake/export_tita_locomotion_interfaces__rosidl_generator_cExport.cmake\n'}
+[0.696269] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/cmake/export_tita_locomotion_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[0.696368] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/cmake/export_tita_locomotion_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[0.696482] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/cmake/export_tita_locomotion_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[0.696604] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/cmake/tita_locomotion_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[0.696700] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/cmake/tita_locomotion_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[0.696791] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/cmake/tita_locomotion_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[0.696903] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/cmake/tita_locomotion_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[0.696997] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/cmake/export_tita_locomotion_interfaces__rosidl_generator_cppExport.cmake\n'}
+[0.697091] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/cmake/export_tita_locomotion_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[0.697184] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/cmake/export_tita_locomotion_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[0.697276] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/cmake/tita_locomotion_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[0.697366] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/cmake/tita_locomotion_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[0.697456] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/cmake/tita_locomotion_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[0.698323] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/cmake/tita_locomotion_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[0.698753] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/cmake/export_tita_locomotion_interfaces__rosidl_generator_pyExport.cmake\n'}
+[0.701742] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/cmake/export_tita_locomotion_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[0.702367] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[0.703415] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[0.703949] (-) TimerEvent: {}
+[0.704093] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[0.704838] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[0.705246] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[0.705626] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[0.705953] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[0.706617] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/cmake/tita_locomotion_interfacesConfig.cmake\n'}
+[0.707099] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/cmake/tita_locomotion_interfacesConfig-version.cmake\n'}
+[0.707556] (tita_locomotion_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/package.xml\n'}
+[0.708239] (tita_locomotion_interfaces) CommandEnded: {'returncode': 0}
+[0.763177] (tita_locomotion_interfaces) JobEnded: {'identifier': 'tita_locomotion_interfaces', 'rc': 0}
+[0.766913] (user_command) JobStarted: {'identifier': 'user_command'}
+[0.785416] (user_command) JobProgress: {'identifier': 'user_command', 'progress': 'cmake'}
+[0.787799] (user_command) JobProgress: {'identifier': 'user_command', 'progress': 'build'}
+[0.789169] (user_command) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/robot/d1_ws/src/TITA-SDK-ROS2/build/user_command', '--', '-j6', '-l6'], 'cwd': '/home/robot/d1_ws/src/TITA-SDK-ROS2/build/user_command', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/robot'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('CODEX_CI', '1'), ('USER', 'robot'), ('SSH_CLIENT', '192.168.42.104 60106 22'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/home/robot/.vscode-server/cli/servers/Stable-10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/server/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/tcf.json","messagesFile":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/nls.messages.json","corruptMarkerFile":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/tcf.json","_cacheRoot":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn","_resolvedLanguagePackCoreLocation":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/10c8e557c8b9f9ed0a87f61f1c9a44bde731c409","_corruptedFile":"/home/robot/.vscode-server/data/clp/b3d577d0e0e421f69f6e9379a6ee9c57.zh-cn/corrupted.info"}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('ROS_PACKAGE_PATH', '/opt/d1_ros2/share'), ('XDG_SESSION_TYPE', 'tty'), ('DEBUG', 'release'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/lib:/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/lib:/opt/d1_ros2/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/robot/.vscode-server/cli/servers/Stable-10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/robot'), ('VSCODE_RECONNECTION_GRACE_TIME', '10800000'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-0f897c80-fb3e-40e4-b438-53f4bb6cc3a8.sock'), ('ROS_PYTHON_VERSION', '3'), ('PAGER', 'cat'), ('LC_CTYPE', 'C.UTF-8'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('COLCON_PREFIX_PATH', '/opt/d1_ros2'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'robot'), ('VSCODE_HANDLES_SIGPIPE', 'true'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/opt/d1_ros2/lib/aarch64-linux-gnu/pkgconfig:/opt/d1_ros2/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('RUST_LOG', 'warn'), ('TERM', 'dumb'), ('XDG_SESSION_ID', 'c1'), ('VSCODE_CLI_REQUIRE_TOKEN', '4dd042cc-6128-431e-b80d-c9a7d6899695'), ('ROS_LOCALHOST_ONLY', '1'), ('PATH', '/home/robot/.local/bin:/home/robot/.codex/tmp/arg0/codex-arg0cBITvQ:/home/robot/.vscode-server/cli/servers/Stable-10c8e557c8b9f9ed0a87f61f1c9a44bde731c409/server/bin/remote-cli:/home/robot/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/robot/.vscode-server/extensions/openai.chatgpt-26.422.62136-linux-arm64/bin/linux-aarch64'), ('VSCODE_AGENT_FOLDER', '/home/robot/.vscode-server'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('LANG', 'en_US.UTF-8'), ('GH_PAGER', 'cat'), ('LS_COLORS', ''), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces:/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup:/opt/d1_ros2:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('ELECTRON_RUN_AS_NODE', '1'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CODEX_THREAD_ID', '019dd706-085f-7fc0-890f-7dbf5d47aea4'), ('GIT_PAGER', 'cat'), ('PWD', '/home/robot/d1_ws/src/TITA-SDK-ROS2/build/user_command'), ('LC_ALL', 'C.UTF-8'), ('SSH_CONNECTION', '192.168.42.104 60106 192.168.42.1 22'), ('PYTHONPATH', '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages:/opt/d1_ros2/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces:/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup:/opt/d1_ros2:/opt/ros/humble')]), 'shell': False}
+[0.804127] (-) TimerEvent: {}
+[0.838799] (user_command) StdoutLine: {'line': b'-- Found ament_cmake_auto: 1.3.12 (/opt/ros/humble/share/ament_cmake_auto/cmake)\n'}
+[0.904360] (-) TimerEvent: {}
+[1.004898] (-) TimerEvent: {}
+[1.105323] (-) TimerEvent: {}
+[1.205830] (-) TimerEvent: {}
+[1.235367] (user_command) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.240257] (user_command) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.252135] (user_command) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.268974] (user_command) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.290680] (user_command) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.305898] (-) TimerEvent: {}
+[1.339538] (user_command) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[1.341712] (user_command) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.406075] (-) TimerEvent: {}
+[1.462283] (user_command) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.506248] (-) TimerEvent: {}
+[1.606648] (-) TimerEvent: {}
+[1.707057] (-) TimerEvent: {}
+[1.767425] (user_command) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[1.780076] (user_command) StderrLine: {'line': b'In this package, headers install destination is set to `include` by ament_auto_package. It is recommended to install `include/user_command` instead and will be the default behavior of ament_auto_package from ROS 2 Kilted Kaiju. On distributions before Kilted, ament_auto_package behaves the same way when you use USE_SCOPED_HEADER_INSTALL_DIR option.\n'}
+[1.784481] (user_command) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[1.785878] (user_command) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[1.786532] (user_command) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/robot/d1_ws/src/TITA-SDK-ROS2/user_command/include\n'}
+[1.786928] (user_command) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[1.787574] (user_command) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[1.787953] (user_command) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[1.788590] (user_command) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.788907] (user_command) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.791570] (user_command) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.807149] (-) TimerEvent: {}
+[1.845729] (user_command) StdoutLine: {'line': b'-- Generating done\n'}
+[1.858125] (user_command) StdoutLine: {'line': b'-- Build files have been written to: /home/robot/d1_ws/src/TITA-SDK-ROS2/build/user_command\n'}
+[1.907325] (-) TimerEvent: {}
+[1.917719] (user_command) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target user_command_lib\n'}
+[1.944795] (user_command) StdoutLine: {'line': b'[ 25%] Building CXX object CMakeFiles/user_command_lib.dir/src/sdk_command_node.cpp.o\n'}
+[2.007503] (-) TimerEvent: {}
+[2.107976] (-) TimerEvent: {}
+[2.208422] (-) TimerEvent: {}
+[2.308870] (-) TimerEvent: {}
+[2.409329] (-) TimerEvent: {}
+[2.509759] (-) TimerEvent: {}
+[2.610249] (-) TimerEvent: {}
+[2.710729] (-) TimerEvent: {}
+[2.811204] (-) TimerEvent: {}
+[2.911702] (-) TimerEvent: {}
+[3.012186] (-) TimerEvent: {}
+[3.112673] (-) TimerEvent: {}
+[3.213169] (-) TimerEvent: {}
+[3.313634] (-) TimerEvent: {}
+[3.414118] (-) TimerEvent: {}
+[3.514572] (-) TimerEvent: {}
+[3.614992] (-) TimerEvent: {}
+[3.715401] (-) TimerEvent: {}
+[3.815855] (-) TimerEvent: {}
+[3.916315] (-) TimerEvent: {}
+[4.016743] (-) TimerEvent: {}
+[4.117159] (-) TimerEvent: {}
+[4.217556] (-) TimerEvent: {}
+[4.317960] (-) TimerEvent: {}
+[4.418380] (-) TimerEvent: {}
+[4.518798] (-) TimerEvent: {}
+[4.619203] (-) TimerEvent: {}
+[4.719648] (-) TimerEvent: {}
+[4.820085] (-) TimerEvent: {}
+[4.920558] (-) TimerEvent: {}
+[5.021063] (-) TimerEvent: {}
+[5.121449] (-) TimerEvent: {}
+[5.221838] (-) TimerEvent: {}
+[5.322230] (-) TimerEvent: {}
+[5.422632] (-) TimerEvent: {}
+[5.523023] (-) TimerEvent: {}
+[5.623419] (-) TimerEvent: {}
+[5.723835] (-) TimerEvent: {}
+[5.824234] (-) TimerEvent: {}
+[5.924633] (-) TimerEvent: {}
+[6.025026] (-) TimerEvent: {}
+[6.125377] (-) TimerEvent: {}
+[6.225777] (-) TimerEvent: {}
+[6.326177] (-) TimerEvent: {}
+[6.426581] (-) TimerEvent: {}
+[6.526977] (-) TimerEvent: {}
+[6.627366] (-) TimerEvent: {}
+[6.727772] (-) TimerEvent: {}
+[6.828162] (-) TimerEvent: {}
+[6.928558] (-) TimerEvent: {}
+[7.028962] (-) TimerEvent: {}
+[7.129359] (-) TimerEvent: {}
+[7.229751] (-) TimerEvent: {}
+[7.330164] (-) TimerEvent: {}
+[7.430566] (-) TimerEvent: {}
+[7.530970] (-) TimerEvent: {}
+[7.631362] (-) TimerEvent: {}
+[7.731757] (-) TimerEvent: {}
+[7.832161] (-) TimerEvent: {}
+[7.932549] (-) TimerEvent: {}
+[8.032945] (-) TimerEvent: {}
+[8.133338] (-) TimerEvent: {}
+[8.233725] (-) TimerEvent: {}
+[8.334129] (-) TimerEvent: {}
+[8.434524] (-) TimerEvent: {}
+[8.534919] (-) TimerEvent: {}
+[8.635313] (-) TimerEvent: {}
+[8.735747] (-) TimerEvent: {}
+[8.836136] (-) TimerEvent: {}
+[8.936534] (-) TimerEvent: {}
+[9.036922] (-) TimerEvent: {}
+[9.137312] (-) TimerEvent: {}
+[9.237712] (-) TimerEvent: {}
+[9.338211] (-) TimerEvent: {}
+[9.438657] (-) TimerEvent: {}
+[9.539068] (-) TimerEvent: {}
+[9.639482] (-) TimerEvent: {}
+[9.739926] (-) TimerEvent: {}
+[9.840334] (-) TimerEvent: {}
+[9.940875] (-) TimerEvent: {}
+[10.041320] (-) TimerEvent: {}
+[10.141735] (-) TimerEvent: {}
+[10.242132] (-) TimerEvent: {}
+[10.342536] (-) TimerEvent: {}
+[10.442933] (-) TimerEvent: {}
+[10.543466] (-) TimerEvent: {}
+[10.643893] (-) TimerEvent: {}
+[10.744331] (-) TimerEvent: {}
+[10.844726] (-) TimerEvent: {}
+[10.945148] (-) TimerEvent: {}
+[11.045560] (-) TimerEvent: {}
+[11.145967] (-) TimerEvent: {}
+[11.246357] (-) TimerEvent: {}
+[11.346755] (-) TimerEvent: {}
+[11.447155] (-) TimerEvent: {}
+[11.547539] (-) TimerEvent: {}
+[11.648015] (-) TimerEvent: {}
+[11.748516] (-) TimerEvent: {}
+[11.848943] (-) TimerEvent: {}
+[11.949321] (-) TimerEvent: {}
+[12.049714] (-) TimerEvent: {}
+[12.150105] (-) TimerEvent: {}
+[12.250541] (-) TimerEvent: {}
+[12.350946] (-) TimerEvent: {}
+[12.451338] (-) TimerEvent: {}
+[12.551747] (-) TimerEvent: {}
+[12.652142] (-) TimerEvent: {}
+[12.752746] (-) TimerEvent: {}
+[12.853381] (-) TimerEvent: {}
+[12.953919] (-) TimerEvent: {}
+[13.054412] (-) TimerEvent: {}
+[13.154909] (-) TimerEvent: {}
+[13.255358] (-) TimerEvent: {}
+[13.355781] (-) TimerEvent: {}
+[13.456212] (-) TimerEvent: {}
+[13.556698] (-) TimerEvent: {}
+[13.657169] (-) TimerEvent: {}
+[13.757657] (-) TimerEvent: {}
+[13.858082] (-) TimerEvent: {}
+[13.958462] (-) TimerEvent: {}
+[14.058852] (-) TimerEvent: {}
+[14.159243] (-) TimerEvent: {}
+[14.259658] (-) TimerEvent: {}
+[14.360051] (-) TimerEvent: {}
+[14.460593] (-) TimerEvent: {}
+[14.561207] (-) TimerEvent: {}
+[14.661687] (-) TimerEvent: {}
+[14.762143] (-) TimerEvent: {}
+[14.862563] (-) TimerEvent: {}
+[14.963139] (-) TimerEvent: {}
+[15.063557] (-) TimerEvent: {}
+[15.163965] (-) TimerEvent: {}
+[15.264368] (-) TimerEvent: {}
+[15.364764] (-) TimerEvent: {}
+[15.465216] (-) TimerEvent: {}
+[15.565704] (-) TimerEvent: {}
+[15.666190] (-) TimerEvent: {}
+[15.766688] (-) TimerEvent: {}
+[15.867178] (-) TimerEvent: {}
+[15.967667] (-) TimerEvent: {}
+[16.068088] (-) TimerEvent: {}
+[16.168480] (-) TimerEvent: {}
+[16.268869] (-) TimerEvent: {}
+[16.369265] (-) TimerEvent: {}
+[16.469657] (-) TimerEvent: {}
+[16.570081] (-) TimerEvent: {}
+[16.670567] (-) TimerEvent: {}
+[16.771021] (-) TimerEvent: {}
+[16.871446] (-) TimerEvent: {}
+[16.971973] (-) TimerEvent: {}
+[17.072458] (-) TimerEvent: {}
+[17.172903] (-) TimerEvent: {}
+[17.273277] (-) TimerEvent: {}
+[17.373646] (-) TimerEvent: {}
+[17.474018] (-) TimerEvent: {}
+[17.574379] (-) TimerEvent: {}
+[17.674750] (-) TimerEvent: {}
+[17.775167] (-) TimerEvent: {}
+[17.875655] (-) TimerEvent: {}
+[17.976149] (-) TimerEvent: {}
+[18.076609] (-) TimerEvent: {}
+[18.177090] (-) TimerEvent: {}
+[18.277572] (-) TimerEvent: {}
+[18.377998] (-) TimerEvent: {}
+[18.478383] (-) TimerEvent: {}
+[18.578770] (-) TimerEvent: {}
+[18.679152] (-) TimerEvent: {}
+[18.779524] (-) TimerEvent: {}
+[18.879953] (-) TimerEvent: {}
+[18.980410] (-) TimerEvent: {}
+[19.080803] (-) TimerEvent: {}
+[19.181170] (-) TimerEvent: {}
+[19.281557] (-) TimerEvent: {}
+[19.381946] (-) TimerEvent: {}
+[19.482333] (-) TimerEvent: {}
+[19.582770] (-) TimerEvent: {}
+[19.683256] (-) TimerEvent: {}
+[19.783765] (-) TimerEvent: {}
+[19.884240] (-) TimerEvent: {}
+[19.984713] (-) TimerEvent: {}
+[20.085201] (-) TimerEvent: {}
+[20.185603] (-) TimerEvent: {}
+[20.285982] (-) TimerEvent: {}
+[20.386354] (-) TimerEvent: {}
+[20.486736] (-) TimerEvent: {}
+[20.587110] (-) TimerEvent: {}
+[20.687508] (-) TimerEvent: {}
+[20.787999] (-) TimerEvent: {}
+[20.888466] (-) TimerEvent: {}
+[20.988959] (-) TimerEvent: {}
+[21.089456] (-) TimerEvent: {}
+[21.189950] (-) TimerEvent: {}
+[21.290377] (-) TimerEvent: {}
+[21.390783] (-) TimerEvent: {}
+[21.491160] (-) TimerEvent: {}
+[21.591564] (-) TimerEvent: {}
+[21.691973] (-) TimerEvent: {}
+[21.792365] (-) TimerEvent: {}
+[21.893162] (-) TimerEvent: {}
+[21.993655] (-) TimerEvent: {}
+[22.094142] (-) TimerEvent: {}
+[22.194625] (-) TimerEvent: {}
+[22.295093] (-) TimerEvent: {}
+[22.395759] (-) TimerEvent: {}
+[22.496132] (-) TimerEvent: {}
+[22.596515] (-) TimerEvent: {}
+[22.696903] (-) TimerEvent: {}
+[22.797289] (-) TimerEvent: {}
+[22.898104] (-) TimerEvent: {}
+[22.998597] (-) TimerEvent: {}
+[23.099129] (-) TimerEvent: {}
+[23.199638] (-) TimerEvent: {}
+[23.300112] (-) TimerEvent: {}
+[23.400790] (-) TimerEvent: {}
+[23.501171] (-) TimerEvent: {}
+[23.601560] (-) TimerEvent: {}
+[23.701940] (-) TimerEvent: {}
+[23.802338] (-) TimerEvent: {}
+[23.902800] (-) TimerEvent: {}
+[24.003306] (-) TimerEvent: {}
+[24.103788] (-) TimerEvent: {}
+[24.204261] (-) TimerEvent: {}
+[24.304688] (-) TimerEvent: {}
+[24.405176] (-) TimerEvent: {}
+[24.505837] (-) TimerEvent: {}
+[24.606227] (-) TimerEvent: {}
+[24.706626] (-) TimerEvent: {}
+[24.807017] (-) TimerEvent: {}
+[24.907414] (-) TimerEvent: {}
+[25.008166] (-) TimerEvent: {}
+[25.108647] (-) TimerEvent: {}
+[25.209141] (-) TimerEvent: {}
+[25.309620] (-) TimerEvent: {}
+[25.410095] (-) TimerEvent: {}
+[25.510522] (-) TimerEvent: {}
+[25.610912] (-) TimerEvent: {}
+[25.711310] (-) TimerEvent: {}
+[25.811714] (-) TimerEvent: {}
+[25.912097] (-) TimerEvent: {}
+[26.012519] (-) TimerEvent: {}
+[26.113011] (-) TimerEvent: {}
+[26.213501] (-) TimerEvent: {}
+[26.313947] (-) TimerEvent: {}
+[26.414342] (-) TimerEvent: {}
+[26.514740] (-) TimerEvent: {}
+[26.615130] (-) TimerEvent: {}
+[26.670723] (user_command) StdoutLine: {'line': b'[ 50%] Linking CXX shared library libuser_command_lib.so\n'}
+[26.715455] (-) TimerEvent: {}
+[26.815857] (-) TimerEvent: {}
+[26.916257] (-) TimerEvent: {}
+[27.016773] (-) TimerEvent: {}
+[27.025665] (user_command) StdoutLine: {'line': b'[ 50%] Built target user_command_lib\n'}
+[27.057810] (user_command) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target user_command_node\n'}
+[27.084870] (user_command) StdoutLine: {'line': b'[ 75%] Building CXX object CMakeFiles/user_command_node.dir/src/main.cpp.o\n'}
+[27.116883] (-) TimerEvent: {}
+[27.217243] (-) TimerEvent: {}
+[27.317621] (-) TimerEvent: {}
+[27.417999] (-) TimerEvent: {}
+[27.518378] (-) TimerEvent: {}
+[27.618764] (-) TimerEvent: {}
+[27.719155] (-) TimerEvent: {}
+[27.819549] (-) TimerEvent: {}
+[27.919958] (-) TimerEvent: {}
+[28.020363] (-) TimerEvent: {}
+[28.120774] (-) TimerEvent: {}
+[28.221183] (-) TimerEvent: {}
+[28.321567] (-) TimerEvent: {}
+[28.421959] (-) TimerEvent: {}
+[28.522346] (-) TimerEvent: {}
+[28.622740] (-) TimerEvent: {}
+[28.723113] (-) TimerEvent: {}
+[28.823511] (-) TimerEvent: {}
+[28.923947] (-) TimerEvent: {}
+[29.024331] (-) TimerEvent: {}
+[29.124739] (-) TimerEvent: {}
+[29.225141] (-) TimerEvent: {}
+[29.325541] (-) TimerEvent: {}
+[29.425941] (-) TimerEvent: {}
+[29.526317] (-) TimerEvent: {}
+[29.626694] (-) TimerEvent: {}
+[29.727090] (-) TimerEvent: {}
+[29.827496] (-) TimerEvent: {}
+[29.927913] (-) TimerEvent: {}
+[30.028311] (-) TimerEvent: {}
+[30.128739] (-) TimerEvent: {}
+[30.229138] (-) TimerEvent: {}
+[30.329536] (-) TimerEvent: {}
+[30.429926] (-) TimerEvent: {}
+[30.530324] (-) TimerEvent: {}
+[30.630718] (-) TimerEvent: {}
+[30.731115] (-) TimerEvent: {}
+[30.831506] (-) TimerEvent: {}
+[30.931907] (-) TimerEvent: {}
+[31.032300] (-) TimerEvent: {}
+[31.132698] (-) TimerEvent: {}
+[31.233098] (-) TimerEvent: {}
+[31.333499] (-) TimerEvent: {}
+[31.433898] (-) TimerEvent: {}
+[31.534295] (-) TimerEvent: {}
+[31.634683] (-) TimerEvent: {}
+[31.735075] (-) TimerEvent: {}
+[31.835485] (-) TimerEvent: {}
+[31.936044] (-) TimerEvent: {}
+[32.036475] (-) TimerEvent: {}
+[32.136865] (-) TimerEvent: {}
+[32.237263] (-) TimerEvent: {}
+[32.337655] (-) TimerEvent: {}
+[32.438125] (-) TimerEvent: {}
+[32.538543] (-) TimerEvent: {}
+[32.638935] (-) TimerEvent: {}
+[32.739329] (-) TimerEvent: {}
+[32.839740] (-) TimerEvent: {}
+[32.940131] (-) TimerEvent: {}
+[33.040522] (-) TimerEvent: {}
+[33.141041] (-) TimerEvent: {}
+[33.241466] (-) TimerEvent: {}
+[33.341857] (-) TimerEvent: {}
+[33.442250] (-) TimerEvent: {}
+[33.542664] (-) TimerEvent: {}
+[33.643073] (-) TimerEvent: {}
+[33.743463] (-) TimerEvent: {}
+[33.843880] (-) TimerEvent: {}
+[33.929400] (user_command) StdoutLine: {'line': b'[100%] Linking CXX executable user_command_node\n'}
+[33.944109] (-) TimerEvent: {}
+[34.044562] (-) TimerEvent: {}
+[34.144968] (-) TimerEvent: {}
+[34.183693] (user_command) StderrLine: {'line': b"/usr/bin/ld: libuser_command_lib.so: undefined reference to `tf2::fromMsg(geometry_msgs::msg::Quaternion_<std::allocator<void> > const&, tf2::Quaternion&)'\n"}
+[34.190471] (user_command) StderrLine: {'line': b'collect2: error: ld returned 1 exit status\n'}
+[34.193618] (user_command) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/user_command_node.dir/build.make:285: user_command_node] Error 1\n'}
+[34.194320] (user_command) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/user_command_node.dir/all] Error 2\n'}
+[34.194452] (user_command) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[34.198035] (user_command) CommandEnded: {'returncode': 2}
+[34.232048] (user_command) JobEnded: {'identifier': 'user_command', 'rc': 2}
+[34.243497] (-) EventReactorShutdown: {}

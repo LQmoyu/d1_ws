@@ -1,0 +1,230 @@
+[0.217s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'user_command']
+[0.217s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=6, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['user_command'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0xffff95bcef80>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffff95e48580>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffff95e48580>>)
+[0.487s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.487s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.487s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.487s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.487s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.488s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.488s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/robot/d1_ws/src/TITA-SDK-ROS2'
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.488s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.489s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.489s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.489s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.489s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.489s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.511s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.511s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.511s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.511s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.511s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.512s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.512s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.512s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.512s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['ignore', 'ignore_ament_install']
+[0.512s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'ignore'
+[0.512s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'ignore_ament_install'
+[0.513s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['colcon_pkg']
+[0.513s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'colcon_pkg'
+[0.513s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['colcon_meta']
+[0.513s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'colcon_meta'
+[0.513s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['ros']
+[0.513s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'ros'
+[0.513s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['cmake', 'python']
+[0.513s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'cmake'
+[0.513s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'python'
+[0.513s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extensions ['python_setup_py']
+[0.513s] Level 1:colcon.colcon_core.package_identification:_identify(docs) by extension 'python_setup_py'
+[0.514s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs_cn) by extensions ['ignore', 'ignore_ament_install']
+[0.514s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs_cn) by extension 'ignore'
+[0.514s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs_cn) by extension 'ignore_ament_install'
+[0.514s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs_cn) by extensions ['colcon_pkg']
+[0.514s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs_cn) by extension 'colcon_pkg'
+[0.514s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs_cn) by extensions ['colcon_meta']
+[0.514s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs_cn) by extension 'colcon_meta'
+[0.514s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs_cn) by extensions ['ros']
+[0.514s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs_cn) by extension 'ros'
+[0.514s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs_cn) by extensions ['cmake', 'python']
+[0.515s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs_cn) by extension 'cmake'
+[0.515s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs_cn) by extension 'python'
+[0.515s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs_cn) by extensions ['python_setup_py']
+[0.515s] Level 1:colcon.colcon_core.package_identification:_identify(docs/docs_cn) by extension 'python_setup_py'
+[0.515s] Level 1:colcon.colcon_core.package_identification:_identify(docs/img) by extensions ['ignore', 'ignore_ament_install']
+[0.515s] Level 1:colcon.colcon_core.package_identification:_identify(docs/img) by extension 'ignore'
+[0.515s] Level 1:colcon.colcon_core.package_identification:_identify(docs/img) by extension 'ignore_ament_install'
+[0.515s] Level 1:colcon.colcon_core.package_identification:_identify(docs/img) by extensions ['colcon_pkg']
+[0.515s] Level 1:colcon.colcon_core.package_identification:_identify(docs/img) by extension 'colcon_pkg'
+[0.515s] Level 1:colcon.colcon_core.package_identification:_identify(docs/img) by extensions ['colcon_meta']
+[0.515s] Level 1:colcon.colcon_core.package_identification:_identify(docs/img) by extension 'colcon_meta'
+[0.515s] Level 1:colcon.colcon_core.package_identification:_identify(docs/img) by extensions ['ros']
+[0.515s] Level 1:colcon.colcon_core.package_identification:_identify(docs/img) by extension 'ros'
+[0.516s] Level 1:colcon.colcon_core.package_identification:_identify(docs/img) by extensions ['cmake', 'python']
+[0.516s] Level 1:colcon.colcon_core.package_identification:_identify(docs/img) by extension 'cmake'
+[0.516s] Level 1:colcon.colcon_core.package_identification:_identify(docs/img) by extension 'python'
+[0.516s] Level 1:colcon.colcon_core.package_identification:_identify(docs/img) by extensions ['python_setup_py']
+[0.516s] Level 1:colcon.colcon_core.package_identification:_identify(docs/img) by extension 'python_setup_py'
+[0.516s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.516s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(path_controller) by extensions ['ignore', 'ignore_ament_install']
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(path_controller) by extension 'ignore'
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(path_controller) by extension 'ignore_ament_install'
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(path_controller) by extensions ['colcon_pkg']
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(path_controller) by extension 'colcon_pkg'
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(path_controller) by extensions ['colcon_meta']
+[0.517s] Level 1:colcon.colcon_core.package_identification:_identify(path_controller) by extension 'colcon_meta'
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(path_controller) by extensions ['ros']
+[0.518s] Level 1:colcon.colcon_core.package_identification:_identify(path_controller) by extension 'ros'
+[0.524s] DEBUG:colcon.colcon_core.package_identification:Package 'path_controller' with type 'ros.ament_python' and name 'path_controller'
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(path_follower) by extensions ['ignore', 'ignore_ament_install']
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(path_follower) by extension 'ignore'
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(path_follower) by extension 'ignore_ament_install'
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(path_follower) by extensions ['colcon_pkg']
+[0.524s] Level 1:colcon.colcon_core.package_identification:_identify(path_follower) by extension 'colcon_pkg'
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(path_follower) by extensions ['colcon_meta']
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(path_follower) by extension 'colcon_meta'
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(path_follower) by extensions ['ros']
+[0.525s] Level 1:colcon.colcon_core.package_identification:_identify(path_follower) by extension 'ros'
+[0.526s] DEBUG:colcon.colcon_core.package_identification:Package 'path_follower' with type 'ros.ament_python' and name 'path_follower'
+[0.526s] Level 1:colcon.colcon_core.package_identification:_identify(tita_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(tita_bringup) by extension 'ignore'
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(tita_bringup) by extension 'ignore_ament_install'
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(tita_bringup) by extensions ['colcon_pkg']
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(tita_bringup) by extension 'colcon_pkg'
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(tita_bringup) by extensions ['colcon_meta']
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(tita_bringup) by extension 'colcon_meta'
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(tita_bringup) by extensions ['ros']
+[0.527s] Level 1:colcon.colcon_core.package_identification:_identify(tita_bringup) by extension 'ros'
+[0.528s] DEBUG:colcon.colcon_core.package_identification:Package 'tita_bringup' with type 'ros.ament_cmake' and name 'tita_bringup'
+[0.529s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.529s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces) by extension 'ignore'
+[0.529s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces) by extension 'ignore_ament_install'
+[0.529s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces) by extensions ['colcon_pkg']
+[0.529s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces) by extension 'colcon_pkg'
+[0.529s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces) by extensions ['colcon_meta']
+[0.529s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces) by extension 'colcon_meta'
+[0.529s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces) by extensions ['ros']
+[0.529s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces) by extension 'ros'
+[0.530s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces) by extensions ['cmake', 'python']
+[0.530s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces) by extension 'cmake'
+[0.530s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces) by extension 'python'
+[0.530s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces) by extensions ['python_setup_py']
+[0.530s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces) by extension 'python_setup_py'
+[0.530s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces/tita_locomotion_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.530s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces/tita_locomotion_interfaces) by extension 'ignore'
+[0.530s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces/tita_locomotion_interfaces) by extension 'ignore_ament_install'
+[0.530s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces/tita_locomotion_interfaces) by extensions ['colcon_pkg']
+[0.530s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces/tita_locomotion_interfaces) by extension 'colcon_pkg'
+[0.530s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces/tita_locomotion_interfaces) by extensions ['colcon_meta']
+[0.531s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces/tita_locomotion_interfaces) by extension 'colcon_meta'
+[0.531s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces/tita_locomotion_interfaces) by extensions ['ros']
+[0.531s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces/tita_locomotion_interfaces) by extension 'ros'
+[0.532s] DEBUG:colcon.colcon_core.package_identification:Package 'tita_interfaces/tita_locomotion_interfaces' with type 'ros.ament_cmake' and name 'tita_locomotion_interfaces'
+[0.532s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces/tita_perception_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.533s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces/tita_perception_interfaces) by extension 'ignore'
+[0.533s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces/tita_perception_interfaces) by extension 'ignore_ament_install'
+[0.533s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces/tita_perception_interfaces) by extensions ['colcon_pkg']
+[0.533s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces/tita_perception_interfaces) by extension 'colcon_pkg'
+[0.533s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces/tita_perception_interfaces) by extensions ['colcon_meta']
+[0.533s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces/tita_perception_interfaces) by extension 'colcon_meta'
+[0.533s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces/tita_perception_interfaces) by extensions ['ros']
+[0.533s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces/tita_perception_interfaces) by extension 'ros'
+[0.535s] DEBUG:colcon.colcon_core.package_identification:Package 'tita_interfaces/tita_perception_interfaces' with type 'ros.ament_cmake' and name 'tita_perception_interfaces'
+[0.535s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces/tita_system_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.535s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces/tita_system_interfaces) by extension 'ignore'
+[0.535s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces/tita_system_interfaces) by extension 'ignore_ament_install'
+[0.535s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces/tita_system_interfaces) by extensions ['colcon_pkg']
+[0.535s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces/tita_system_interfaces) by extension 'colcon_pkg'
+[0.535s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces/tita_system_interfaces) by extensions ['colcon_meta']
+[0.535s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces/tita_system_interfaces) by extension 'colcon_meta'
+[0.535s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces/tita_system_interfaces) by extensions ['ros']
+[0.535s] Level 1:colcon.colcon_core.package_identification:_identify(tita_interfaces/tita_system_interfaces) by extension 'ros'
+[0.537s] DEBUG:colcon.colcon_core.package_identification:Package 'tita_interfaces/tita_system_interfaces' with type 'ros.ament_cmake' and name 'tita_system_interfaces'
+[0.537s] Level 1:colcon.colcon_core.package_identification:_identify(user_command) by extensions ['ignore', 'ignore_ament_install']
+[0.537s] Level 1:colcon.colcon_core.package_identification:_identify(user_command) by extension 'ignore'
+[0.537s] Level 1:colcon.colcon_core.package_identification:_identify(user_command) by extension 'ignore_ament_install'
+[0.538s] Level 1:colcon.colcon_core.package_identification:_identify(user_command) by extensions ['colcon_pkg']
+[0.538s] Level 1:colcon.colcon_core.package_identification:_identify(user_command) by extension 'colcon_pkg'
+[0.538s] Level 1:colcon.colcon_core.package_identification:_identify(user_command) by extensions ['colcon_meta']
+[0.538s] Level 1:colcon.colcon_core.package_identification:_identify(user_command) by extension 'colcon_meta'
+[0.538s] Level 1:colcon.colcon_core.package_identification:_identify(user_command) by extensions ['ros']
+[0.538s] Level 1:colcon.colcon_core.package_identification:_identify(user_command) by extension 'ros'
+[0.539s] DEBUG:colcon.colcon_core.package_identification:Package 'user_command' with type 'ros.ament_cmake' and name 'user_command'
+[0.540s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.540s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.540s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.540s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.540s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.585s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'tita_bringup' in 'tita_bringup'
+[0.585s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'tita_locomotion_interfaces' in 'tita_interfaces/tita_locomotion_interfaces'
+[0.585s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'tita_perception_interfaces' in 'tita_interfaces/tita_perception_interfaces'
+[0.585s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'tita_system_interfaces' in 'tita_interfaces/tita_system_interfaces'
+[0.585s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'path_controller' in 'path_controller'
+[0.586s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'path_follower' in 'path_follower'
+[0.587s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.587s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.590s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 18 installed packages in /opt/d1_ros2
+[0.592s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 229 installed packages in /opt/ros/humble
+[0.595s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.682s] Level 5:colcon.colcon_core.verb:set package 'user_command' build argument 'cmake_args' from command line to 'None'
+[0.682s] Level 5:colcon.colcon_core.verb:set package 'user_command' build argument 'cmake_target' from command line to 'None'
+[0.682s] Level 5:colcon.colcon_core.verb:set package 'user_command' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.682s] Level 5:colcon.colcon_core.verb:set package 'user_command' build argument 'cmake_clean_cache' from command line to 'False'
+[0.682s] Level 5:colcon.colcon_core.verb:set package 'user_command' build argument 'cmake_clean_first' from command line to 'False'
+[0.682s] Level 5:colcon.colcon_core.verb:set package 'user_command' build argument 'cmake_force_configure' from command line to 'False'
+[0.682s] Level 5:colcon.colcon_core.verb:set package 'user_command' build argument 'ament_cmake_args' from command line to 'None'
+[0.682s] Level 5:colcon.colcon_core.verb:set package 'user_command' build argument 'catkin_cmake_args' from command line to 'None'
+[0.683s] Level 5:colcon.colcon_core.verb:set package 'user_command' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.683s] DEBUG:colcon.colcon_core.verb:Building package 'user_command' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/robot/d1_ws/src/TITA-SDK-ROS2/build/user_command', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command', 'merge_install': False, 'path': '/home/robot/d1_ws/src/TITA-SDK-ROS2/user_command', 'symlink_install': False, 'test_result_base': None}
+[0.683s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.685s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.685s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/robot/d1_ws/src/TITA-SDK-ROS2/user_command' with build type 'ament_cmake'
+[0.685s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/robot/d1_ws/src/TITA-SDK-ROS2/user_command'
+[0.692s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.692s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.692s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.695s] ERROR:colcon.colcon_cmake.task.cmake.build:Failed to find the following files:
+- /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/share/tita_bringup/package.sh
+- /home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/share/tita_locomotion_interfaces/package.sh
+Check that the following packages have been built:
+- tita_bringup
+- tita_locomotion_interfaces
+[0.695s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(user_command)
+[0.701s] Level 1:colcon.colcon_core.environment:checking '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command' for CMake module files
+[0.702s] Level 1:colcon.colcon_core.environment:checking '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command' for CMake config files
+[0.702s] Level 1:colcon.colcon_core.environment:checking '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/bin'
+[0.702s] Level 1:colcon.colcon_core.environment:checking '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/lib/pkgconfig/user_command.pc'
+[0.703s] Level 1:colcon.colcon_core.environment:checking '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/lib/python3.10/site-packages'
+[0.703s] Level 1:colcon.colcon_core.environment:checking '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/bin'
+[0.704s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/package.ps1'
+[0.705s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/package.dsv'
+[0.706s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/package.sh'
+[0.707s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/package.bash'
+[0.709s] INFO:colcon.colcon_core.shell:Creating package script '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/package.zsh'
+[0.710s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/colcon-core/packages/user_command)
+[0.721s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[0.721s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[0.721s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '1'
+[0.721s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[0.734s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[0.734s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[0.734s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[0.734s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[0.735s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.AccessDenied: Failed to connect to socket /run/user/1000/bus: Operation not permitted
+[0.735s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[0.735s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/local_setup.ps1'
+[0.737s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/_local_setup_util_ps1.py'
+[0.741s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/setup.ps1'
+[0.742s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/local_setup.sh'
+[0.744s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/_local_setup_util_sh.py'
+[0.745s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/setup.sh'
+[0.746s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/local_setup.bash'
+[0.747s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/setup.bash'
+[0.749s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/local_setup.zsh'
+[0.750s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/setup.zsh'

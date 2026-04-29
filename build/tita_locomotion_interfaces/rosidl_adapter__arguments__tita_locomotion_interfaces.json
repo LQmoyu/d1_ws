@@ -1,0 +1,7 @@
+{
+  "package_name": "tita_locomotion_interfaces",
+  "non_idl_tuples": [
+    "/home/robot/d1_ws/src/TITA-SDK-ROS2/tita_interfaces/tita_locomotion_interfaces:msg/LocomotionCmd.msg",
+    "/home/robot/d1_ws/src/TITA-SDK-ROS2/tita_interfaces/tita_locomotion_interfaces:msg/MotorsStatus.msg"
+  ]
+}

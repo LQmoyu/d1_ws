@@ -1,0 +1,6 @@
+In this package, headers install destination is set to `include` by ament_auto_package. It is recommended to install `include/user_command` instead and will be the default behavior of ament_auto_package from ROS 2 Kilted Kaiju. On distributions before Kilted, ament_auto_package behaves the same way when you use USE_SCOPED_HEADER_INSTALL_DIR option.
+/usr/bin/ld: libuser_command_lib.so: undefined reference to `tf2::fromMsg(geometry_msgs::msg::Quaternion_<std::allocator<void> > const&, tf2::Quaternion&)'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/user_command_node.dir/build.make:285: user_command_node] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/user_command_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

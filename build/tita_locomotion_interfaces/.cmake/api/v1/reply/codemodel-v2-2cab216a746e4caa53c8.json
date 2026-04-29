@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-7aa4d21e0253e26d2806.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "tita_locomotion_interfaces__py",
+					"jsonFile" : "directory-tita_locomotion_interfaces__py-44ba66ab3cb32e5531b0.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/robot/d1_ws/src/TITA-SDK-ROS2/build/tita_locomotion_interfaces/tita_locomotion_interfaces__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "tita_locomotion_interfaces",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_tita_locomotion_interfaces_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_tita_locomotion_interfaces_egg-dd014eab38f023928fcc.json",
+					"name" : "ament_cmake_python_build_tita_locomotion_interfaces_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_tita_locomotion_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_tita_locomotion_interfaces-75ec10fc44b925d8acb4.json",
+					"name" : "ament_cmake_python_copy_tita_locomotion_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tita_locomotion_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tita_locomotion_interfaces-a0d1398dbfdbc074c116.json",
+					"name" : "tita_locomotion_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tita_locomotion_interfaces__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tita_locomotion_interfaces__cpp-1bbf0a1fc60b90b18947.json",
+					"name" : "tita_locomotion_interfaces__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "tita_locomotion_interfaces__py::@d679def8a3e6a8e41c57",
+					"jsonFile" : "target-tita_locomotion_interfaces__py-0243585b7ef4a6ace169.json",
+					"name" : "tita_locomotion_interfaces__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tita_locomotion_interfaces__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tita_locomotion_interfaces__rosidl_generator_c-289f2f285675ef10c739.json",
+					"name" : "tita_locomotion_interfaces__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tita_locomotion_interfaces__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tita_locomotion_interfaces__rosidl_generator_py-1caa474bd6d139d476fd.json",
+					"name" : "tita_locomotion_interfaces__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tita_locomotion_interfaces__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tita_locomotion_interfaces__rosidl_typesupport_c-9d519a8d5d08d84ed740.json",
+					"name" : "tita_locomotion_interfaces__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tita_locomotion_interfaces__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tita_locomotion_interfaces__rosidl_typesupport_c__pyext-a81c2c036bc853bf20f9.json",
+					"name" : "tita_locomotion_interfaces__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tita_locomotion_interfaces__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tita_locomotion_interfaces__rosidl_typesupport_cpp-0a8e6c7e27d78bd754c5.json",
+					"name" : "tita_locomotion_interfaces__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tita_locomotion_interfaces__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tita_locomotion_interfaces__rosidl_typesupport_fastrtps_c-d85b0b798be0671e5dbc.json",
+					"name" : "tita_locomotion_interfaces__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tita_locomotion_interfaces__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tita_locomotion_interfaces__rosidl_typesupport_fastrtps_c__pyext-b8a60de1da3855d3ec4e.json",
+					"name" : "tita_locomotion_interfaces__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tita_locomotion_interfaces__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tita_locomotion_interfaces__rosidl_typesupport_fastrtps_cpp-c961af3ba9067af3a630.json",
+					"name" : "tita_locomotion_interfaces__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tita_locomotion_interfaces__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tita_locomotion_interfaces__rosidl_typesupport_introspection_c-1810d51626368e596a91.json",
+					"name" : "tita_locomotion_interfaces__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tita_locomotion_interfaces__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tita_locomotion_interfaces__rosidl_typesupport_introspection_c__pyext-d713009b210df2343f9a.json",
+					"name" : "tita_locomotion_interfaces__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tita_locomotion_interfaces__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tita_locomotion_interfaces__rosidl_typesupport_introspection_cpp-a3f5b262766e6020c999.json",
+					"name" : "tita_locomotion_interfaces__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tita_locomotion_interfaces_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tita_locomotion_interfaces_uninstall-f793acc113c7080e923d.json",
+					"name" : "tita_locomotion_interfaces_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-b54ea8b27692f0cffd5f.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/robot/d1_ws/src/TITA-SDK-ROS2/build/tita_locomotion_interfaces",
+		"source" : "/home/robot/d1_ws/src/TITA-SDK-ROS2/tita_interfaces/tita_locomotion_interfaces"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

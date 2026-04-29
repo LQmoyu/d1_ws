@@ -1,0 +1,11 @@
+[0.000000] (-) TimerEvent: {}
+[0.000197] (-) JobUnselected: {'identifier': 'path_controller'}
+[0.000424] (-) JobUnselected: {'identifier': 'path_follower'}
+[0.000831] (-) JobUnselected: {'identifier': 'tita_bringup'}
+[0.000983] (-) JobUnselected: {'identifier': 'tita_locomotion_interfaces'}
+[0.001211] (-) JobUnselected: {'identifier': 'tita_perception_interfaces'}
+[0.001268] (-) JobUnselected: {'identifier': 'tita_system_interfaces'}
+[0.001392] (user_command) JobQueued: {'identifier': 'user_command', 'dependencies': OrderedDict([('tita_bringup', '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup'), ('tita_locomotion_interfaces', '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces')])}
+[0.001494] (user_command) JobStarted: {'identifier': 'user_command'}
+[0.026073] (user_command) JobEnded: {'identifier': 'user_command', 'rc': 1}
+[0.036794] (-) EventReactorShutdown: {}

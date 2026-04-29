@@ -1,0 +1,10 @@
+/home/robot/d1_ws/src/TITA-SDK-ROS2/build/tita_bringup/CMakeFiles/uninstall.dir
+/home/robot/d1_ws/src/TITA-SDK-ROS2/build/tita_bringup/CMakeFiles/tita_bringup_uninstall.dir
+/home/robot/d1_ws/src/TITA-SDK-ROS2/build/tita_bringup/CMakeFiles/tita_bringup_lib.dir
+/home/robot/d1_ws/src/TITA-SDK-ROS2/build/tita_bringup/CMakeFiles/test.dir
+/home/robot/d1_ws/src/TITA-SDK-ROS2/build/tita_bringup/CMakeFiles/edit_cache.dir
+/home/robot/d1_ws/src/TITA-SDK-ROS2/build/tita_bringup/CMakeFiles/rebuild_cache.dir
+/home/robot/d1_ws/src/TITA-SDK-ROS2/build/tita_bringup/CMakeFiles/list_install_components.dir
+/home/robot/d1_ws/src/TITA-SDK-ROS2/build/tita_bringup/CMakeFiles/install.dir
+/home/robot/d1_ws/src/TITA-SDK-ROS2/build/tita_bringup/CMakeFiles/install/local.dir
+/home/robot/d1_ws/src/TITA-SDK-ROS2/build/tita_bringup/CMakeFiles/install/strip.dir

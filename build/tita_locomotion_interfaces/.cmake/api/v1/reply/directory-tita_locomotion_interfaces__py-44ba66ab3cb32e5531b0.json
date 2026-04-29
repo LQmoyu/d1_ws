@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "tita_locomotion_interfaces__py",
+		"source" : "/home/robot/d1_ws/src/TITA-SDK-ROS2/build/tita_locomotion_interfaces/tita_locomotion_interfaces__py"
+	}
+}
