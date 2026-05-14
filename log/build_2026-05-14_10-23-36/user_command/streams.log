@@ -1,0 +1,71 @@
+[0.028s] Invoking command in '/home/robot/d1_ws/src/TITA-SDK-ROS2/build/user_command': AMENT_PREFIX_PATH=/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces:/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces:/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup:/opt/d1_ros2:/opt/ros/humble LD_LIBRARY_PATH=/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/lib:/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/robot/d1_ws/src/TITA-SDK-ROS2/build/user_command -- -j6 -l6
+[0.073s] -- Found ament_cmake_auto: 1.3.12 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[0.478s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.482s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.495s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.512s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.534s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.588s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.591s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.714s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.887s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.902s] In this package, headers install destination is set to `include` by ament_auto_package. It is recommended to install `include/user_command` instead and will be the default behavior of ament_auto_package from ROS 2 Kilted Kaiju. On distributions before Kilted, ament_auto_package behaves the same way when you use USE_SCOPED_HEADER_INSTALL_DIR option.
+[0.910s] -- Added test 'copyright' to check source files copyright and LICENSE
+[0.912s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.913s] -- Configured cppcheck include dirs: /home/robot/d1_ws/src/TITA-SDK-ROS2/user_command/include
+[0.913s] -- Configured cppcheck exclude dirs and/or files: 
+[0.914s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[0.914s] -- Configured cpplint exclude dirs and/or files: 
+[0.915s] -- Added test 'lint_cmake' to check CMake code style
+[0.916s] -- Added test 'xmllint' to check XML markup files
+[0.920s] -- Configuring done
+[0.976s] -- Generating done
+[0.987s] -- Build files have been written to: /home/robot/d1_ws/src/TITA-SDK-ROS2/build/user_command
+[1.048s] Consolidate compiler generated dependencies of target user_command_lib
+[1.078s] [ 25%] Building CXX object CMakeFiles/user_command_lib.dir/src/sdk_command_node.cpp.o
+[12.206s] [ 50%] Linking CXX shared library libuser_command_lib.so
+[12.459s] [ 50%] Built target user_command_lib
+[12.491s] Consolidate compiler generated dependencies of target user_command_node
+[12.519s] [ 75%] Building CXX object CMakeFiles/user_command_node.dir/src/main.cpp.o
+[18.883s] [100%] Linking CXX executable user_command_node
+[19.126s] [100%] Built target user_command_node
+[19.153s] Invoked command in '/home/robot/d1_ws/src/TITA-SDK-ROS2/build/user_command' returned '0': AMENT_PREFIX_PATH=/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces:/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces:/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup:/opt/d1_ros2:/opt/ros/humble LD_LIBRARY_PATH=/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/lib:/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/robot/d1_ws/src/TITA-SDK-ROS2/build/user_command -- -j6 -l6
+[19.172s] Invoking command in '/home/robot/d1_ws/src/TITA-SDK-ROS2/build/user_command': AMENT_PREFIX_PATH=/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces:/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces:/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup:/opt/d1_ros2:/opt/ros/humble LD_LIBRARY_PATH=/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/lib:/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/robot/d1_ws/src/TITA-SDK-ROS2/build/user_command
+[19.188s] -- Install configuration: ""
+[19.189s] -- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/launch
+[19.190s] -- Installing: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/launch/user_command.launch.py
+[19.190s] -- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/config
+[19.190s] -- Installing: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/config/param.yaml
+[19.191s] -- Installing: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/scripts
+[19.191s] -- Installing: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/scripts/start_user_command.sh
+[19.191s] -- Installing: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/scripts/install_user_command_service.sh
+[19.192s] -- Installing: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/systemd
+[19.192s] -- Installing: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/systemd/user-command.service
+[19.193s] -- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/include
+[19.193s] -- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/include/sdk_command
+[19.193s] -- Installing: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/include/sdk_command/sdk_command_node.hpp
+[19.194s] -- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/environment/library_path.sh
+[19.194s] -- Installing: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/environment/library_path.dsv
+[19.195s] -- Installing: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/lib/libuser_command_lib.so
+[19.196s] -- Set runtime path of "/home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/lib/libuser_command_lib.so" to ""
+[19.196s] -- Installing: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/lib/user_command/user_command_node
+[19.197s] -- Set runtime path of "/home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/lib/user_command/user_command_node" to ""
+[19.197s] -- Installing: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/ament_index/resource_index/package_run_dependencies/user_command
+[19.197s] -- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/ament_index/resource_index/parent_prefix_path/user_command
+[19.198s] -- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/environment/ament_prefix_path.sh
+[19.199s] -- Installing: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/environment/ament_prefix_path.dsv
+[19.201s] -- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/environment/path.sh
+[19.202s] -- Installing: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/environment/path.dsv
+[19.203s] -- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/local_setup.bash
+[19.204s] -- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/local_setup.sh
+[19.204s] -- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/local_setup.zsh
+[19.206s] -- Installing: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/local_setup.dsv
+[19.206s] -- Installing: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/package.dsv
+[19.207s] -- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/ament_index/resource_index/packages/user_command
+[19.208s] -- Installing: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/cmake/ament_cmake_export_dependencies-extras.cmake
+[19.209s] -- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/cmake/ament_cmake_export_include_directories-extras.cmake
+[19.209s] -- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/cmake/ament_cmake_export_libraries-extras.cmake
+[19.210s] -- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/cmake/user_commandConfig.cmake
+[19.211s] -- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/cmake/user_commandConfig-version.cmake
+[19.212s] -- Installing: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/package.xml
+[19.214s] Invoked command in '/home/robot/d1_ws/src/TITA-SDK-ROS2/build/user_command' returned '0': AMENT_PREFIX_PATH=/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces:/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces:/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup:/opt/d1_ros2:/opt/ros/humble LD_LIBRARY_PATH=/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/lib:/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/robot/d1_ws/src/TITA-SDK-ROS2/build/user_command

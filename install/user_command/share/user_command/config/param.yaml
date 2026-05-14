@@ -6,18 +6,19 @@
       local_port: 8890
       sender_ip: "192.168.19.93"
       sender_port: 8888
-      odom_udp_ip: "192.168.19.93"
-      odom_udp_port: 8891
       heartbeat_hz: 2.0
       cmd_timeout_sec: 0.3
-      odom_pub_hz: 50.0
       body_height: 0.2
       fsm_mode: "transform_up"
-      odom_frame: "odom"
-      base_frame: "base_link"
       require_init_packet: false
-      enable_odom_from_tf: true
-      enable_odom_udp: true
       enable_cmd_limit: true
+      enable_heartbeat: true
+      heartbeat_use_broadcast: false
+      heartbeat_broadcast_ip: "255.255.255.255"
+      strict_sender_check: true
+      allow_dynamic_sender: false
+      allow_sender_relock: false
+      publish_ddt_user_command: true
+      ddt_user_command_topic: "command/user_command"
       max_linear_speed: 3.0
       max_angular_speed: 6.0

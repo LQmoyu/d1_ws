@@ -12,5 +12,13 @@
       fsm_mode: "transform_up"
       require_init_packet: false
       enable_cmd_limit: true
+      enable_heartbeat: true
+      heartbeat_use_broadcast: false
+      heartbeat_broadcast_ip: "255.255.255.255"
+      strict_sender_check: true
+      allow_dynamic_sender: false
+      allow_sender_relock: false
+      publish_ddt_user_command: true
+      ddt_user_command_topic: "command/user_command"
       max_linear_speed: 3.0
       max_angular_speed: 6.0

@@ -24,6 +24,7 @@ sys.path.insert(0, os.path.join(get_package_share_directory('tita_bringup'), 'la
 from launch_utils import tita_namespace
 
 def generate_launch_description():
+    ns = os.environ.get('ROBOT_NS', tita_namespace)
     config = os.path.join(
         get_package_share_directory('user_command'),
         'config',
@@ -35,7 +36,7 @@ def generate_launch_description():
             package='user_command',
             executable='user_command_node',
             name='user_command_node',
-            namespace=tita_namespace,
+            namespace=ns,
             output='screen',
             parameters=[config]
         )

@@ -15,9 +15,11 @@
 #include "sdk_command/sdk_command_node.hpp"
 
 #include <algorithm>
+#include <array>
 #include <arpa/inet.h>
 #include <cerrno>
 #include <cstring>
+#include <stdexcept>
 #include <sys/select.h>
 #include <sys/socket.h>
 #include <unistd.h>
@@ -52,6 +54,14 @@ SDKCmdNode::SDKCmdNode(const rclcpp::NodeOptions & options)
   this->get_parameter("fsm_mode", fsm_mode_);
   this->get_parameter("require_init_packet", require_init_packet_);
   this->get_parameter("enable_cmd_limit", enable_cmd_limit_);
+  this->get_parameter("enable_heartbeat", enable_heartbeat_);
+  this->get_parameter("heartbeat_use_broadcast", heartbeat_use_broadcast_);
+  this->get_parameter("heartbeat_broadcast_ip", heartbeat_broadcast_ip_);
+  this->get_parameter("strict_sender_check", strict_sender_check_);
+  this->get_parameter("allow_dynamic_sender", allow_dynamic_sender_);
+  this->get_parameter("allow_sender_relock", allow_sender_relock_);
+  this->get_parameter("publish_ddt_user_command", publish_ddt_user_command_);
+  this->get_parameter("ddt_user_command_topic", ddt_user_command_topic_);
   this->get_parameter("max_linear_speed", max_linear_speed_);
   this->get_parameter("max_angular_speed", max_angular_speed_);
 
@@ -70,6 +80,10 @@ SDKCmdNode::SDKCmdNode(const rclcpp::NodeOptions & options)
 
   user_sdk_publisher_ = this->create_publisher<tita_locomotion_interfaces::msg::LocomotionCmd>(
     tita_topic::user_command, 10);
+  if (publish_ddt_user_command_) {
+    ddt_user_command_publisher_ = this->create_publisher<ddt_msgs::msg::UserCommand>(
+      ddt_user_command_topic_, 10);
+  }
 
   if (!initUdpSocket()) {
     throw std::runtime_error("Failed to initialize UDP socket for SDKCmdNode.");
@@ -88,22 +102,31 @@ SDKCmdNode::SDKCmdNode(const rclcpp::NodeOptions & options)
 
   RCLCPP_INFO(
     this->get_logger(),
-    "SDK UDP receiver started. listen=%s:%d sender=%s:%d pub=%.1fHz timeout=%.2fs mode=%s",
+    "SDK UDP receiver started. listen=%s:%d sender=%s:%d pub=%.1fHz timeout=%.2fs mode=%s heartbeat=%s strict_sender=%s dynamic_sender=%s relock=%s hb_broadcast=%s(%s) ddt_pub=%s ddt_topic=%s",
     local_ip_.c_str(), local_port_,
     sender_ip_.empty() ? "<unset>" : sender_ip_.c_str(),
-    sender_port_, pub_freq_, cmd_timeout_sec_, fsm_mode_.c_str());
+    sender_port_, pub_freq_, cmd_timeout_sec_, fsm_mode_.c_str(),
+    enable_heartbeat_ ? "on" : "off",
+    strict_sender_check_ ? "on" : "off",
+    allow_dynamic_sender_ ? "on" : "off",
+    allow_sender_relock_ ? "on" : "off",
+    heartbeat_use_broadcast_ ? "on" : "off",
+    heartbeat_broadcast_ip_.c_str(),
+    publish_ddt_user_command_ ? "on" : "off",
+    ddt_user_command_topic_.c_str());
 }
 
 SDKCmdNode::~SDKCmdNode()
 {
   running_.store(false);
-  if (socket_fd_ >= 0) {
-    close(socket_fd_);
-    socket_fd_ = -1;
-  }
 
   if (recv_thread_.joinable()) {
     recv_thread_.join();
+  }
+
+  if (socket_fd_ >= 0) {
+    close(socket_fd_);
+    socket_fd_ = -1;
   }
 }
 
@@ -118,6 +141,10 @@ bool SDKCmdNode::initUdpSocket()
   int reuse = 1;
   if (setsockopt(socket_fd_, SOL_SOCKET, SO_REUSEADDR, &reuse, sizeof(reuse)) < 0) {
     RCLCPP_WARN(this->get_logger(), "setsockopt(SO_REUSEADDR) failed: %s", std::strerror(errno));
+  }
+  int broadcast_enable = 1;
+  if (setsockopt(socket_fd_, SOL_SOCKET, SO_BROADCAST, &broadcast_enable, sizeof(broadcast_enable)) < 0) {
+    RCLCPP_WARN(this->get_logger(), "setsockopt(SO_BROADCAST) failed: %s", std::strerror(errno));
   }
 
   sockaddr_in local_addr {};
@@ -147,11 +174,18 @@ bool SDKCmdNode::initUdpSocket()
       socket_fd_ = -1;
       return false;
     }
-    sender_addr_valid_ = true;
+
+    {
+      std::lock_guard<std::mutex> lock(sender_addr_mutex_);
+      sender_addr_ = sender_addr;
+      sender_addr_valid_ = true;
+    }
   } else {
-    RCLCPP_WARN(
-      this->get_logger(),
-      "sender_ip is empty, heartbeat will be disabled. Set sender_ip to receive server-side CMD_VEL.");
+    if (enable_heartbeat_) {
+      RCLCPP_WARN(
+        this->get_logger(),
+        "sender_ip is empty. Heartbeat requires either sender_ip or runtime sender auto-learning.");
+    }
   }
 
   return true;
@@ -159,34 +193,33 @@ bool SDKCmdNode::initUdpSocket()
 
 void SDKCmdNode::heartbeatCallback()
 {
-  if (socket_fd_ < 0 || !sender_addr_valid_) {
+  if (!enable_heartbeat_ || socket_fd_ < 0) {
     return;
   }
 
-  constexpr size_t data_size = 1U;
-  constexpr size_t packet_size = 4U + 4U + data_size + 4U + 4U;
-  std::array<uint8_t, packet_size> buffer {};
-
-  writeNetworkU32(buffer.data(), kFrameHeader);
-  writeNetworkU32(buffer.data() + 4, data_size);
-  buffer[8] = kMsgTypeHeartbeat;
-  const uint32_t crc = calculateCrc32(buffer.data() + 8, data_size);
-  writeNetworkU32(buffer.data() + 8 + data_size, crc);
-  writeNetworkU32(buffer.data() + 8 + data_size + 4, kFrameTail);
-
+  bool sender_valid = false;
   sockaddr_in sender_addr {};
-  sender_addr.sin_family = AF_INET;
-  sender_addr.sin_port = htons(static_cast<uint16_t>(sender_port_));
-  inet_pton(AF_INET, sender_ip_.c_str(), &sender_addr.sin_addr);
+  {
+    std::lock_guard<std::mutex> lock(sender_addr_mutex_);
+    sender_valid = sender_addr_valid_;
+    sender_addr = sender_addr_;
+  }
 
-  const ssize_t send_len = sendto(
-    socket_fd_, buffer.data(), buffer.size(), 0,
-    reinterpret_cast<const sockaddr *>(&sender_addr), sizeof(sender_addr));
+  if (sender_valid) {
+    sendHeartbeatTo(sender_addr);
+  }
 
-  if (send_len < 0) {
-    RCLCPP_WARN_THROTTLE(
-      this->get_logger(), *this->get_clock(), 2000,
-      "Send heartbeat failed: %s", std::strerror(errno));
+  if (heartbeat_use_broadcast_) {
+    sockaddr_in broadcast_addr {};
+    broadcast_addr.sin_family = AF_INET;
+    broadcast_addr.sin_port = htons(static_cast<uint16_t>(sender_port_));
+    if (inet_pton(AF_INET, heartbeat_broadcast_ip_.c_str(), &broadcast_addr.sin_addr) > 0) {
+      sendHeartbeatTo(broadcast_addr);
+    } else {
+      RCLCPP_WARN_THROTTLE(
+        this->get_logger(), *this->get_clock(), 3000,
+        "Invalid heartbeat_broadcast_ip: %s", heartbeat_broadcast_ip_.c_str());
+    }
   }
 }
 
@@ -194,7 +227,7 @@ void SDKCmdNode::recvLoop()
 {
   std::array<uint8_t, 1024> recv_buffer {};
 
-  while (running_.load()) {
+  while (running_.load() && socket_fd_ >= 0) {
     fd_set readfds;
     FD_ZERO(&readfds);
     FD_SET(socket_fd_, &readfds);
@@ -221,11 +254,61 @@ void SDKCmdNode::recvLoop()
     uint8_t msg_type = 0U;
     std::array<float, 6> vel {};
     if (!parsePacket(recv_buffer.data(), static_cast<size_t>(recv_len), msg_type, vel)) {
+      RCLCPP_WARN_THROTTLE(
+        this->get_logger(), *this->get_clock(), 2000,
+        "Drop UDP packet from %s:%u (parse failed, len=%zd)",
+        inet_ntoa(remote_addr.sin_addr), ntohs(remote_addr.sin_port), recv_len);
+      continue;
+    }
+
+    bool sender_valid = false;
+    {
+      std::lock_guard<std::mutex> lock(sender_addr_mutex_);
+      sender_valid = sender_addr_valid_;
+    }
+
+    if (!sender_valid && allow_dynamic_sender_ &&
+      (msg_type == kMsgTypeCmdVel || msg_type == kMsgTypeInit))
+    {
+      updateSenderAddr(remote_addr);
+    }
+
+    if (strict_sender_check_ && !isSenderMatch(remote_addr)) {
+      if (allow_sender_relock_ && allow_dynamic_sender_ &&
+        (msg_type == kMsgTypeCmdVel || msg_type == kMsgTypeInit))
+      {
+        RCLCPP_WARN_THROTTLE(
+          this->get_logger(), *this->get_clock(), 3000,
+          "Sender mismatch. Re-lock sender to %s:%u",
+          inet_ntoa(remote_addr.sin_addr), ntohs(remote_addr.sin_port));
+        updateSenderAddr(remote_addr);
+      } else {
+        RCLCPP_WARN_THROTTLE(
+          this->get_logger(), *this->get_clock(), 2000,
+          "Drop UDP packet from unexpected sender %s:%u",
+          inet_ntoa(remote_addr.sin_addr), ntohs(remote_addr.sin_port));
+        continue;
+      }
+    }
+
+    if (strict_sender_check_ && !isSenderMatch(remote_addr)) {
+      RCLCPP_WARN_THROTTLE(
+        this->get_logger(), *this->get_clock(), 2000,
+        "Drop UDP packet from unexpected sender %s:%u",
+        inet_ntoa(remote_addr.sin_addr), ntohs(remote_addr.sin_port));
       continue;
     }
 
     if (msg_type == kMsgTypeInit) {
       received_init_ = true;
+
+      {
+        std::lock_guard<std::mutex> lock(cmd_mutex_);
+        latest_vel_ = {0.0F, 0.0F, 0.0F, 0.0F, 0.0F, 0.0F};
+        latest_cmd_time_ = std::chrono::steady_clock::now();
+        has_valid_cmd_ = true;
+      }
+
       RCLCPP_INFO_THROTTLE(
         this->get_logger(), *this->get_clock(), 3000,
         "Received INIT packet from %s:%u", inet_ntoa(remote_addr.sin_addr), ntohs(remote_addr.sin_port));
@@ -248,6 +331,11 @@ void SDKCmdNode::recvLoop()
       latest_cmd_time_ = std::chrono::steady_clock::now();
       has_valid_cmd_ = true;
     }
+
+    RCLCPP_INFO_THROTTLE(
+      this->get_logger(), *this->get_clock(), 1000,
+      "Accepted CMD_VEL from %s:%u vx=%.3f vy=%.3f wz=%.3f",
+      inet_ntoa(remote_addr.sin_addr), ntohs(remote_addr.sin_port), vel[0], vel[1], vel[5]);
   }
 }
 
@@ -283,22 +371,86 @@ void SDKCmdNode::timerCallback()
 
 void SDKCmdNode::publishVelCommand(const std::array<float, 6> & vel)
 {
-  auto msg = tita_locomotion_interfaces::msg::LocomotionCmd();
-  msg.header.stamp = this->now();
-  msg.header.frame_id = "cmd";
-  msg.fsm_mode = fsm_mode_;
+  const auto stamp = this->now();
 
-  msg.pose.position.z = body_height_;
-  msg.pose.orientation.w = 1.0;
+  auto tita_msg = tita_locomotion_interfaces::msg::LocomotionCmd();
+  tita_msg.header.stamp = stamp;
+  tita_msg.header.frame_id = "cmd";
+  tita_msg.fsm_mode = fsm_mode_;
 
-  msg.twist.linear.x = vel[0];
-  msg.twist.linear.y = vel[1];
-  msg.twist.linear.z = vel[2];
-  msg.twist.angular.x = vel[3];
-  msg.twist.angular.y = vel[4];
-  msg.twist.angular.z = vel[5];
+  tita_msg.pose.position.z = body_height_;
+  tita_msg.pose.orientation.w = 1.0;
 
-  user_sdk_publisher_->publish(msg);
+  tita_msg.twist.linear.x = vel[0];
+  tita_msg.twist.linear.y = vel[1];
+  tita_msg.twist.linear.z = vel[2];
+  tita_msg.twist.angular.x = vel[3];
+  tita_msg.twist.angular.y = vel[4];
+  tita_msg.twist.angular.z = vel[5];
+
+  user_sdk_publisher_->publish(tita_msg);
+
+  if (publish_ddt_user_command_ && ddt_user_command_publisher_) {
+    auto ddt_msg = ddt_msgs::msg::UserCommand();
+    ddt_msg.header.stamp = stamp;
+    ddt_msg.header.frame_id = "cmd";
+    ddt_msg.fsm_mode = fsm_mode_;
+    ddt_msg.pose = tita_msg.pose;
+    ddt_msg.twist = tita_msg.twist;
+    ddt_user_command_publisher_->publish(ddt_msg);
+  }
+}
+
+void SDKCmdNode::sendHeartbeatTo(const sockaddr_in & target_addr)
+{
+  constexpr size_t data_size = 1U;
+  constexpr size_t packet_size = 4U + 4U + data_size + 4U + 4U;
+  std::array<uint8_t, packet_size> buffer {};
+
+  writeNetworkU32(buffer.data(), kFrameHeader);
+  writeNetworkU32(buffer.data() + 4, data_size);
+  buffer[8] = kMsgTypeHeartbeat;
+  const uint32_t crc = calculateCrc32(buffer.data() + 8, data_size);
+  writeNetworkU32(buffer.data() + 8 + data_size, crc);
+  writeNetworkU32(buffer.data() + 8 + data_size + 4, kFrameTail);
+
+  const ssize_t send_len = sendto(
+    socket_fd_, buffer.data(), buffer.size(), 0,
+    reinterpret_cast<const sockaddr *>(&target_addr), sizeof(target_addr));
+
+  if (send_len < 0) {
+    RCLCPP_WARN_THROTTLE(
+      this->get_logger(), *this->get_clock(), 2000,
+      "Send heartbeat failed: %s", std::strerror(errno));
+  }
+}
+
+bool SDKCmdNode::isSenderMatch(const sockaddr_in & remote_addr) const
+{
+  std::lock_guard<std::mutex> lock(sender_addr_mutex_);
+  if (!sender_addr_valid_) {
+    return false;
+  }
+
+  return sender_addr_.sin_addr.s_addr == remote_addr.sin_addr.s_addr &&
+         sender_addr_.sin_port == remote_addr.sin_port;
+}
+
+void SDKCmdNode::updateSenderAddr(const sockaddr_in & remote_addr)
+{
+  {
+    std::lock_guard<std::mutex> lock(sender_addr_mutex_);
+    sender_addr_ = remote_addr;
+    sender_addr_valid_ = true;
+  }
+
+  char ip_buf[INET_ADDRSTRLEN] = {0};
+  const char * ip_str = inet_ntop(AF_INET, &remote_addr.sin_addr, ip_buf, sizeof(ip_buf));
+  RCLCPP_INFO(
+    this->get_logger(),
+    "UDP sender locked to %s:%u",
+    ip_str == nullptr ? "<invalid>" : ip_str,
+    ntohs(remote_addr.sin_port));
 }
 
 uint32_t SDKCmdNode::calculateCrc32(const uint8_t * data, size_t length)

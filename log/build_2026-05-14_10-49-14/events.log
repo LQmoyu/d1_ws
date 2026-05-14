@@ -1,0 +1,275 @@
+[0.000000] (-) TimerEvent: {}
+[0.000227] (-) JobUnselected: {'identifier': 'path_controller'}
+[0.000474] (-) JobUnselected: {'identifier': 'path_follower'}
+[0.000895] (-) JobUnselected: {'identifier': 'tita_bringup'}
+[0.001063] (-) JobUnselected: {'identifier': 'tita_locomotion_interfaces'}
+[0.001286] (-) JobUnselected: {'identifier': 'tita_perception_interfaces'}
+[0.001364] (-) JobUnselected: {'identifier': 'tita_system_interfaces'}
+[0.001424] (user_command) JobQueued: {'identifier': 'user_command', 'dependencies': OrderedDict([('tita_bringup', '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup'), ('tita_locomotion_interfaces', '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces')])}
+[0.001494] (user_command) JobStarted: {'identifier': 'user_command'}
+[0.018463] (user_command) JobProgress: {'identifier': 'user_command', 'progress': 'cmake'}
+[0.019585] (user_command) JobProgress: {'identifier': 'user_command', 'progress': 'build'}
+[0.020805] (user_command) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/robot/d1_ws/src/TITA-SDK-ROS2/build/user_command', '--', '-j6', '-l6'], 'cwd': '/home/robot/d1_ws/src/TITA-SDK-ROS2/build/user_command', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/robot'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('CODEX_CI', '1'), ('USER', 'robot'), ('SSH_CLIENT', '192.168.42.100 58457 22'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/home/robot/.vscode-server/cli/servers/Stable-974500e64f0d1cfdf7c9821a2a51c2cb3bf0e561/server/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/robot/.vscode-server/data/clp/b912e1cc94c8380c6bb426bdce2c540f.zh-cn/tcf.json","messagesFile":"/home/robot/.vscode-server/data/clp/b912e1cc94c8380c6bb426bdce2c540f.zh-cn/974500e64f0d1cfdf7c9821a2a51c2cb3bf0e561/nls.messages.json","corruptMarkerFile":"/home/robot/.vscode-server/data/clp/b912e1cc94c8380c6bb426bdce2c540f.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"b912e1cc94c8380c6bb426bdce2c540f.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/robot/.vscode-server/data/clp/b912e1cc94c8380c6bb426bdce2c540f.zh-cn/tcf.json","_cacheRoot":"/home/robot/.vscode-server/data/clp/b912e1cc94c8380c6bb426bdce2c540f.zh-cn","_resolvedLanguagePackCoreLocation":"/home/robot/.vscode-server/data/clp/b912e1cc94c8380c6bb426bdce2c540f.zh-cn/974500e64f0d1cfdf7c9821a2a51c2cb3bf0e561","_corruptedFile":"/home/robot/.vscode-server/data/clp/b912e1cc94c8380c6bb426bdce2c540f.zh-cn/corrupted.info"}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('ROS_PACKAGE_PATH', '/opt/d1_ros2/share'), ('XDG_SESSION_TYPE', 'tty'), ('DEBUG', 'release'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/lib:/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/lib:/opt/d1_ros2/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/robot/.vscode-server/cli/servers/Stable-974500e64f0d1cfdf7c9821a2a51c2cb3bf0e561/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/robot'), ('VSCODE_RECONNECTION_GRACE_TIME', '10800000'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-27d9da21-8283-4b5c-987e-359592f5ef91.sock'), ('ROS_PYTHON_VERSION', '3'), ('PAGER', 'cat'), ('LC_CTYPE', 'C.UTF-8'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('COLCON_PREFIX_PATH', '/opt/d1_ros2'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'robot'), ('VSCODE_HANDLES_SIGPIPE', 'true'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/opt/d1_ros2/lib/aarch64-linux-gnu/pkgconfig:/opt/d1_ros2/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('RUST_LOG', 'warn'), ('TERM', 'dumb'), ('XDG_SESSION_ID', 'c2'), ('VSCODE_CLI_REQUIRE_TOKEN', '7fb3e8fb-0aa8-4612-8ab9-415307994347'), ('ROS_LOCALHOST_ONLY', '1'), ('PATH', '/home/robot/.local/bin:/home/robot/.codex/tmp/arg0/codex-arg0Zcjvx0:/home/robot/.vscode-server/cli/servers/Stable-974500e64f0d1cfdf7c9821a2a51c2cb3bf0e561/server/bin/remote-cli:/home/robot/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/robot/.vscode-server/extensions/openai.chatgpt-26.506.31421-linux-arm64/bin/linux-aarch64'), ('VSCODE_AGENT_FOLDER', '/home/robot/.vscode-server'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('GH_PAGER', 'cat'), ('LS_COLORS', ''), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces:/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup:/opt/d1_ros2:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('ELECTRON_RUN_AS_NODE', '1'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CODEX_THREAD_ID', '019e25fe-9b43-7082-aaf1-d9a6201655ab'), ('GIT_PAGER', 'cat'), ('PWD', '/home/robot/d1_ws/src/TITA-SDK-ROS2/build/user_command'), ('LC_ALL', 'C.UTF-8'), ('SSH_CONNECTION', '192.168.42.100 58457 192.168.42.1 22'), ('PYTHONPATH', '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages:/opt/d1_ros2/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces:/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup:/opt/d1_ros2:/opt/ros/humble')]), 'shell': False}
+[0.099494] (-) TimerEvent: {}
+[0.103151] (user_command) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target user_command_lib\n'}
+[0.132504] (user_command) StdoutLine: {'line': b'[ 25%] Building CXX object CMakeFiles/user_command_lib.dir/src/sdk_command_node.cpp.o\n'}
+[0.199661] (-) TimerEvent: {}
+[0.300076] (-) TimerEvent: {}
+[0.400538] (-) TimerEvent: {}
+[0.501051] (-) TimerEvent: {}
+[0.601555] (-) TimerEvent: {}
+[0.702064] (-) TimerEvent: {}
+[0.802562] (-) TimerEvent: {}
+[0.903072] (-) TimerEvent: {}
+[1.003552] (-) TimerEvent: {}
+[1.104012] (-) TimerEvent: {}
+[1.204483] (-) TimerEvent: {}
+[1.304995] (-) TimerEvent: {}
+[1.405482] (-) TimerEvent: {}
+[1.505966] (-) TimerEvent: {}
+[1.606448] (-) TimerEvent: {}
+[1.706983] (-) TimerEvent: {}
+[1.807484] (-) TimerEvent: {}
+[1.907992] (-) TimerEvent: {}
+[2.008488] (-) TimerEvent: {}
+[2.109032] (-) TimerEvent: {}
+[2.209554] (-) TimerEvent: {}
+[2.310049] (-) TimerEvent: {}
+[2.410549] (-) TimerEvent: {}
+[2.511042] (-) TimerEvent: {}
+[2.611789] (-) TimerEvent: {}
+[2.712240] (-) TimerEvent: {}
+[2.812760] (-) TimerEvent: {}
+[2.913218] (-) TimerEvent: {}
+[3.013673] (-) TimerEvent: {}
+[3.114154] (-) TimerEvent: {}
+[3.214607] (-) TimerEvent: {}
+[3.315050] (-) TimerEvent: {}
+[3.415524] (-) TimerEvent: {}
+[3.516005] (-) TimerEvent: {}
+[3.616471] (-) TimerEvent: {}
+[3.718100] (-) TimerEvent: {}
+[3.818572] (-) TimerEvent: {}
+[3.919085] (-) TimerEvent: {}
+[4.019589] (-) TimerEvent: {}
+[4.120065] (-) TimerEvent: {}
+[4.220566] (-) TimerEvent: {}
+[4.321080] (-) TimerEvent: {}
+[4.421569] (-) TimerEvent: {}
+[4.522064] (-) TimerEvent: {}
+[4.622575] (-) TimerEvent: {}
+[4.723071] (-) TimerEvent: {}
+[4.823569] (-) TimerEvent: {}
+[4.924076] (-) TimerEvent: {}
+[5.024579] (-) TimerEvent: {}
+[5.125077] (-) TimerEvent: {}
+[5.225570] (-) TimerEvent: {}
+[5.326064] (-) TimerEvent: {}
+[5.426572] (-) TimerEvent: {}
+[5.527071] (-) TimerEvent: {}
+[5.627556] (-) TimerEvent: {}
+[5.728037] (-) TimerEvent: {}
+[5.828518] (-) TimerEvent: {}
+[5.929024] (-) TimerEvent: {}
+[6.029494] (-) TimerEvent: {}
+[6.129966] (-) TimerEvent: {}
+[6.230447] (-) TimerEvent: {}
+[6.330927] (-) TimerEvent: {}
+[6.431435] (-) TimerEvent: {}
+[6.531965] (-) TimerEvent: {}
+[6.632469] (-) TimerEvent: {}
+[6.733013] (-) TimerEvent: {}
+[6.833514] (-) TimerEvent: {}
+[6.934005] (-) TimerEvent: {}
+[7.034516] (-) TimerEvent: {}
+[7.135013] (-) TimerEvent: {}
+[7.235515] (-) TimerEvent: {}
+[7.336014] (-) TimerEvent: {}
+[7.436516] (-) TimerEvent: {}
+[7.537052] (-) TimerEvent: {}
+[7.637608] (-) TimerEvent: {}
+[7.738116] (-) TimerEvent: {}
+[7.838614] (-) TimerEvent: {}
+[7.939146] (-) TimerEvent: {}
+[8.039649] (-) TimerEvent: {}
+[8.140139] (-) TimerEvent: {}
+[8.240678] (-) TimerEvent: {}
+[8.341155] (-) TimerEvent: {}
+[8.441672] (-) TimerEvent: {}
+[8.542144] (-) TimerEvent: {}
+[8.642633] (-) TimerEvent: {}
+[8.743135] (-) TimerEvent: {}
+[8.843645] (-) TimerEvent: {}
+[8.944113] (-) TimerEvent: {}
+[9.044657] (-) TimerEvent: {}
+[9.145162] (-) TimerEvent: {}
+[9.245661] (-) TimerEvent: {}
+[9.346141] (-) TimerEvent: {}
+[9.446655] (-) TimerEvent: {}
+[9.547165] (-) TimerEvent: {}
+[9.647669] (-) TimerEvent: {}
+[9.748168] (-) TimerEvent: {}
+[9.848702] (-) TimerEvent: {}
+[9.949198] (-) TimerEvent: {}
+[10.049708] (-) TimerEvent: {}
+[10.150205] (-) TimerEvent: {}
+[10.250687] (-) TimerEvent: {}
+[10.351165] (-) TimerEvent: {}
+[10.451654] (-) TimerEvent: {}
+[10.552163] (-) TimerEvent: {}
+[10.652699] (-) TimerEvent: {}
+[10.753217] (-) TimerEvent: {}
+[10.853728] (-) TimerEvent: {}
+[10.954231] (-) TimerEvent: {}
+[11.054732] (-) TimerEvent: {}
+[11.155245] (-) TimerEvent: {}
+[11.255750] (-) TimerEvent: {}
+[11.356256] (-) TimerEvent: {}
+[11.456769] (-) TimerEvent: {}
+[11.557279] (-) TimerEvent: {}
+[11.657772] (-) TimerEvent: {}
+[11.758265] (-) TimerEvent: {}
+[11.858774] (-) TimerEvent: {}
+[11.959335] (-) TimerEvent: {}
+[12.059802] (-) TimerEvent: {}
+[12.160299] (-) TimerEvent: {}
+[12.260818] (-) TimerEvent: {}
+[12.361312] (-) TimerEvent: {}
+[12.461801] (-) TimerEvent: {}
+[12.562254] (-) TimerEvent: {}
+[12.662730] (-) TimerEvent: {}
+[12.763209] (-) TimerEvent: {}
+[12.863677] (-) TimerEvent: {}
+[12.964163] (-) TimerEvent: {}
+[13.064673] (-) TimerEvent: {}
+[13.165122] (-) TimerEvent: {}
+[13.265556] (-) TimerEvent: {}
+[13.365998] (-) TimerEvent: {}
+[13.466440] (-) TimerEvent: {}
+[13.566927] (-) TimerEvent: {}
+[13.667419] (-) TimerEvent: {}
+[13.767897] (-) TimerEvent: {}
+[13.868392] (-) TimerEvent: {}
+[13.968905] (-) TimerEvent: {}
+[14.069430] (-) TimerEvent: {}
+[14.169936] (-) TimerEvent: {}
+[14.270391] (-) TimerEvent: {}
+[14.370883] (-) TimerEvent: {}
+[14.471357] (-) TimerEvent: {}
+[14.571867] (-) TimerEvent: {}
+[14.588741] (user_command) StdoutLine: {'line': b'[ 50%] Linking CXX shared library libuser_command_lib.so\n'}
+[14.672071] (-) TimerEvent: {}
+[14.772608] (-) TimerEvent: {}
+[14.856439] (user_command) StdoutLine: {'line': b'[ 50%] Built target user_command_lib\n'}
+[14.872771] (-) TimerEvent: {}
+[14.888811] (user_command) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target user_command_node\n'}
+[14.917575] (user_command) StdoutLine: {'line': b'[ 75%] Building CXX object CMakeFiles/user_command_node.dir/src/main.cpp.o\n'}
+[14.972947] (-) TimerEvent: {}
+[15.073368] (-) TimerEvent: {}
+[15.173831] (-) TimerEvent: {}
+[15.274354] (-) TimerEvent: {}
+[15.374864] (-) TimerEvent: {}
+[15.475368] (-) TimerEvent: {}
+[15.575847] (-) TimerEvent: {}
+[15.676322] (-) TimerEvent: {}
+[15.776833] (-) TimerEvent: {}
+[15.877317] (-) TimerEvent: {}
+[15.977807] (-) TimerEvent: {}
+[16.078290] (-) TimerEvent: {}
+[16.178776] (-) TimerEvent: {}
+[16.279298] (-) TimerEvent: {}
+[16.379817] (-) TimerEvent: {}
+[16.480325] (-) TimerEvent: {}
+[16.580840] (-) TimerEvent: {}
+[16.681329] (-) TimerEvent: {}
+[16.781848] (-) TimerEvent: {}
+[16.882346] (-) TimerEvent: {}
+[16.982844] (-) TimerEvent: {}
+[17.083354] (-) TimerEvent: {}
+[17.183859] (-) TimerEvent: {}
+[17.284391] (-) TimerEvent: {}
+[17.384900] (-) TimerEvent: {}
+[17.485405] (-) TimerEvent: {}
+[17.585889] (-) TimerEvent: {}
+[17.686393] (-) TimerEvent: {}
+[17.786897] (-) TimerEvent: {}
+[17.887398] (-) TimerEvent: {}
+[17.987905] (-) TimerEvent: {}
+[18.088412] (-) TimerEvent: {}
+[18.188934] (-) TimerEvent: {}
+[18.289474] (-) TimerEvent: {}
+[18.389989] (-) TimerEvent: {}
+[18.490490] (-) TimerEvent: {}
+[18.590981] (-) TimerEvent: {}
+[18.691487] (-) TimerEvent: {}
+[18.792014] (-) TimerEvent: {}
+[18.892529] (-) TimerEvent: {}
+[18.993062] (-) TimerEvent: {}
+[19.093572] (-) TimerEvent: {}
+[19.194093] (-) TimerEvent: {}
+[19.294605] (-) TimerEvent: {}
+[19.395094] (-) TimerEvent: {}
+[19.495593] (-) TimerEvent: {}
+[19.596149] (-) TimerEvent: {}
+[19.696668] (-) TimerEvent: {}
+[19.797181] (-) TimerEvent: {}
+[19.897692] (-) TimerEvent: {}
+[19.998162] (-) TimerEvent: {}
+[20.098638] (-) TimerEvent: {}
+[20.199110] (-) TimerEvent: {}
+[20.299633] (-) TimerEvent: {}
+[20.400129] (-) TimerEvent: {}
+[20.500657] (-) TimerEvent: {}
+[20.601164] (-) TimerEvent: {}
+[20.701671] (-) TimerEvent: {}
+[20.802169] (-) TimerEvent: {}
+[20.902663] (-) TimerEvent: {}
+[20.937861] (user_command) StdoutLine: {'line': b'[100%] Linking CXX executable user_command_node\n'}
+[21.002841] (-) TimerEvent: {}
+[21.103312] (-) TimerEvent: {}
+[21.203780] (-) TimerEvent: {}
+[21.226217] (user_command) StdoutLine: {'line': b'[100%] Built target user_command_node\n'}
+[21.247140] (user_command) CommandEnded: {'returncode': 0}
+[21.249413] (user_command) JobProgress: {'identifier': 'user_command', 'progress': 'install'}
+[21.267954] (user_command) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/robot/d1_ws/src/TITA-SDK-ROS2/build/user_command'], 'cwd': '/home/robot/d1_ws/src/TITA-SDK-ROS2/build/user_command', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/robot'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('CODEX_CI', '1'), ('USER', 'robot'), ('SSH_CLIENT', '192.168.42.100 58457 22'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"zh-cn","osLocale":"zh-cn","resolvedLanguage":"zh-cn","defaultMessagesFile":"/home/robot/.vscode-server/cli/servers/Stable-974500e64f0d1cfdf7c9821a2a51c2cb3bf0e561/server/out/nls.messages.json","languagePack":{"translationsConfigFile":"/home/robot/.vscode-server/data/clp/b912e1cc94c8380c6bb426bdce2c540f.zh-cn/tcf.json","messagesFile":"/home/robot/.vscode-server/data/clp/b912e1cc94c8380c6bb426bdce2c540f.zh-cn/974500e64f0d1cfdf7c9821a2a51c2cb3bf0e561/nls.messages.json","corruptMarkerFile":"/home/robot/.vscode-server/data/clp/b912e1cc94c8380c6bb426bdce2c540f.zh-cn/corrupted.info"},"locale":"zh-cn","availableLanguages":{"*":"zh-cn"},"_languagePackId":"b912e1cc94c8380c6bb426bdce2c540f.zh-cn","_languagePackSupport":true,"_translationsConfigFile":"/home/robot/.vscode-server/data/clp/b912e1cc94c8380c6bb426bdce2c540f.zh-cn/tcf.json","_cacheRoot":"/home/robot/.vscode-server/data/clp/b912e1cc94c8380c6bb426bdce2c540f.zh-cn","_resolvedLanguagePackCoreLocation":"/home/robot/.vscode-server/data/clp/b912e1cc94c8380c6bb426bdce2c540f.zh-cn/974500e64f0d1cfdf7c9821a2a51c2cb3bf0e561","_corruptedFile":"/home/robot/.vscode-server/data/clp/b912e1cc94c8380c6bb426bdce2c540f.zh-cn/corrupted.info"}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('ROS_PACKAGE_PATH', '/opt/d1_ros2/share'), ('XDG_SESSION_TYPE', 'tty'), ('DEBUG', 'release'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/lib:/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup/lib:/opt/d1_ros2/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('BROWSER', '/home/robot/.vscode-server/cli/servers/Stable-974500e64f0d1cfdf7c9821a2a51c2cb3bf0e561/server/bin/helpers/browser.sh'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/robot'), ('VSCODE_RECONNECTION_GRACE_TIME', '10800000'), ('VSCODE_IPC_HOOK_CLI', '/run/user/1000/vscode-ipc-27d9da21-8283-4b5c-987e-359592f5ef91.sock'), ('ROS_PYTHON_VERSION', '3'), ('PAGER', 'cat'), ('LC_CTYPE', 'C.UTF-8'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', ''), ('COLCON_PREFIX_PATH', '/opt/d1_ros2'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'robot'), ('VSCODE_HANDLES_SIGPIPE', 'true'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/opt/d1_ros2/lib/aarch64-linux-gnu/pkgconfig:/opt/d1_ros2/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('RUST_LOG', 'warn'), ('TERM', 'dumb'), ('XDG_SESSION_ID', 'c2'), ('VSCODE_CLI_REQUIRE_TOKEN', '7fb3e8fb-0aa8-4612-8ab9-415307994347'), ('ROS_LOCALHOST_ONLY', '1'), ('PATH', '/home/robot/.local/bin:/home/robot/.codex/tmp/arg0/codex-arg0Zcjvx0:/home/robot/.vscode-server/cli/servers/Stable-974500e64f0d1cfdf7c9821a2a51c2cb3bf0e561/server/bin/remote-cli:/home/robot/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/robot/.vscode-server/extensions/openai.chatgpt-26.506.31421-linux-arm64/bin/linux-aarch64'), ('VSCODE_AGENT_FOLDER', '/home/robot/.vscode-server'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('LANG', 'en_US.UTF-8'), ('GH_PAGER', 'cat'), ('LS_COLORS', ''), ('ROS_DOMAIN_ID', '42'), ('AMENT_PREFIX_PATH', '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces:/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup:/opt/d1_ros2:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('ELECTRON_RUN_AS_NODE', '1'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CODEX_THREAD_ID', '019e25fe-9b43-7082-aaf1-d9a6201655ab'), ('GIT_PAGER', 'cat'), ('PWD', '/home/robot/d1_ws/src/TITA-SDK-ROS2/build/user_command'), ('LC_ALL', 'C.UTF-8'), ('SSH_CONNECTION', '192.168.42.100 58457 192.168.42.1 22'), ('PYTHONPATH', '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces/local/lib/python3.10/dist-packages:/opt/d1_ros2/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_locomotion_interfaces:/home/robot/d1_ws/src/TITA-SDK-ROS2/install/tita_bringup:/opt/d1_ros2:/opt/ros/humble')]), 'shell': False}
+[21.287373] (user_command) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[21.288382] (user_command) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/launch\n'}
+[21.288803] (user_command) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/launch/user_command.launch.py\n'}
+[21.289305] (user_command) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/config\n'}
+[21.289908] (user_command) StdoutLine: {'line': b'-- Installing: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/config/param.yaml\n'}
+[21.290139] (user_command) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/scripts\n'}
+[21.290717] (user_command) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/scripts/start_user_command.sh\n'}
+[21.290935] (user_command) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/scripts/install_user_command_service.sh\n'}
+[21.291199] (user_command) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/systemd\n'}
+[21.293113] (user_command) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/systemd/user-command.service\n'}
+[21.293491] (user_command) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/include\n'}
+[21.293799] (user_command) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/include/sdk_command\n'}
+[21.294718] (user_command) StdoutLine: {'line': b'-- Installing: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/include/sdk_command/sdk_command_node.hpp\n'}
+[21.296770] (user_command) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/environment/library_path.sh\n'}
+[21.298668] (user_command) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/environment/library_path.dsv\n'}
+[21.300427] (user_command) StdoutLine: {'line': b'-- Installing: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/lib/libuser_command_lib.so\n'}
+[21.301157] (user_command) StdoutLine: {'line': b'-- Set runtime path of "/home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/lib/libuser_command_lib.so" to ""\n'}
+[21.303620] (user_command) StdoutLine: {'line': b'-- Installing: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/lib/user_command/user_command_node\n'}
+[21.304052] (-) TimerEvent: {}
+[21.304146] (user_command) StdoutLine: {'line': b'-- Set runtime path of "/home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/lib/user_command/user_command_node" to ""\n'}
+[21.305461] (user_command) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/ament_index/resource_index/package_run_dependencies/user_command\n'}
+[21.307527] (user_command) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/ament_index/resource_index/parent_prefix_path/user_command\n'}
+[21.309568] (user_command) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/environment/ament_prefix_path.sh\n'}
+[21.310130] (user_command) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/environment/ament_prefix_path.dsv\n'}
+[21.310744] (user_command) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/environment/path.sh\n'}
+[21.311563] (user_command) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/environment/path.dsv\n'}
+[21.312115] (user_command) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/local_setup.bash\n'}
+[21.312583] (user_command) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/local_setup.sh\n'}
+[21.313112] (user_command) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/local_setup.zsh\n'}
+[21.313575] (user_command) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/local_setup.dsv\n'}
+[21.313999] (user_command) StdoutLine: {'line': b'-- Installing: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/package.dsv\n'}
+[21.315272] (user_command) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/ament_index/resource_index/packages/user_command\n'}
+[21.320410] (user_command) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[21.320984] (user_command) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[21.322997] (user_command) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[21.323922] (user_command) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/cmake/user_commandConfig.cmake\n'}
+[21.325561] (user_command) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/cmake/user_commandConfig-version.cmake\n'}
+[21.326015] (user_command) StdoutLine: {'line': b'-- Up-to-date: /home/robot/d1_ws/src/TITA-SDK-ROS2/install/user_command/share/user_command/package.xml\n'}
+[21.327800] (user_command) CommandEnded: {'returncode': 0}
+[21.363112] (user_command) JobEnded: {'identifier': 'user_command', 'rc': 0}
+[21.365309] (-) EventReactorShutdown: {}

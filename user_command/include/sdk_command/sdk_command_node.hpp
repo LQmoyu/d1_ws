@@ -23,6 +23,9 @@
 #include <string>
 #include <thread>
 
+#include <netinet/in.h>
+
+#include "ddt_msgs/msg/user_command.hpp"
 #include "rclcpp/rclcpp.hpp"
 #include "tita_locomotion_interfaces/msg/locomotion_cmd.hpp"
 #include "tita_utils/topic_names.hpp"
@@ -44,12 +47,16 @@ private:
   void recvLoop();
   void heartbeatCallback();
   void timerCallback();
+  void sendHeartbeatTo(const sockaddr_in & target_addr);
+  bool isSenderMatch(const sockaddr_in & remote_addr) const;
+  void updateSenderAddr(const sockaddr_in & remote_addr);
   static uint32_t calculateCrc32(const uint8_t * data, size_t length);
   bool parsePacket(
     const uint8_t * buffer, size_t recv_len, uint8_t & msg_type, std::array<float, 6> & vel) const;
   void publishVelCommand(const std::array<float, 6> & vel);
 
   rclcpp::Publisher<tita_locomotion_interfaces::msg::LocomotionCmd>::SharedPtr user_sdk_publisher_;
+  rclcpp::Publisher<ddt_msgs::msg::UserCommand>::SharedPtr ddt_user_command_publisher_;
   rclcpp::TimerBase::SharedPtr heartbeat_timer_;
   rclcpp::TimerBase::SharedPtr timer_;
 
@@ -57,6 +64,8 @@ private:
   std::atomic<bool> running_{false};
 
   int socket_fd_ = -1;
+  mutable std::mutex sender_addr_mutex_;
+  sockaddr_in sender_addr_ {};
   bool sender_addr_valid_ = false;
 
   std::mutex cmd_mutex_;
@@ -76,6 +85,14 @@ private:
   std::string fsm_mode_ = "transform_up";
   bool require_init_packet_ = false;
   bool enable_cmd_limit_ = true;
+  bool enable_heartbeat_ = true;
+  bool heartbeat_use_broadcast_ = true;
+  std::string heartbeat_broadcast_ip_ = "255.255.255.255";
+  bool strict_sender_check_ = true;
+  bool allow_dynamic_sender_ = true;
+  bool allow_sender_relock_ = false;
+  bool publish_ddt_user_command_ = true;
+  std::string ddt_user_command_topic_ = "command/user_command";
   double max_linear_speed_ = 3.0;
   double max_angular_speed_ = 6.0;
 };
